@@ -18,59 +18,27 @@ namespace ProjekatAutomat_VM
             PrimeniStil();
         }
 
+        //Promenljiva za prikazivanje ubacenog novca
+        private int ubacenNovac = 0;
+        //adminpswd
+        private string adminPswd = "admin";
+
         private void txtAdminIdProizvoda_TextChanged(object sender, EventArgs e)
         {
 
         }
 
-        private void btnCifra1_Click(object sender, EventArgs e)
+        private void rtbIdProizvoda_TextChanged(object sender, EventArgs e)
         {
-            rtbIdProizvoda.Text = rtbIdProizvoda.Text + "1";
+
         }
 
-        private void btnCifra2_Click(object sender, EventArgs e)
+        // Jedan handler za sve cifre (0-9): dopisuje tekst kliknutog dugmeta
+        // ID ima najvise 2 cifre, pa kad je polje puno, klik se ignorise
+        private void Cifra_Click(object sender, EventArgs e)
         {
-            rtbIdProizvoda.Text = rtbIdProizvoda.Text + "2";
-        }
-        
-        private void btnCifra3_Click(object sender, EventArgs e)
-        {
-            rtbIdProizvoda.Text = rtbIdProizvoda.Text + "3";
-        }
-
-        private void btnCifra4_Click(object sender, EventArgs e)
-        {
-            rtbIdProizvoda.Text = rtbIdProizvoda.Text + "4";
-        }
-
-        private void btnCifra5_Click(object sender, EventArgs e)
-        {
-            rtbIdProizvoda.Text = rtbIdProizvoda.Text + "5";
-        }
-
-        private void btnCifra6_Click(object sender, EventArgs e)
-        {
-            rtbIdProizvoda.Text = rtbIdProizvoda.Text + "6";
-        }   
-
-        private void btnCifra7_Click(object sender, EventArgs e)
-        {
-            rtbIdProizvoda.Text = rtbIdProizvoda.Text + "7";
-        }
-
-        private void btnCifra8_Click(object sender, EventArgs e)
-        {
-            rtbIdProizvoda.Text = rtbIdProizvoda.Text + "8";
-        }
-
-        private void btnCifra9_Click(object sender, EventArgs e)
-        {
-            rtbIdProizvoda.Text = rtbIdProizvoda.Text + "9";
-        }
-
-        private void btnCifra0_Click(object sender, EventArgs e)
-        {
-            rtbIdProizvoda.Text = rtbIdProizvoda.Text + "0";
+            if (rtbIdProizvoda.Text.Length >= 2) return;
+            rtbIdProizvoda.Text += ((Button)sender).Text;
         }
 
         private void btnObrisiId_Click(object sender, EventArgs e)
@@ -80,17 +48,118 @@ namespace ProjekatAutomat_VM
 
         private void btnOkId_Click(object sender, EventArgs e)
         {
+            switch(rtbIdProizvoda.Text)
+            {
+                case "11":
+                    
+                    break;
+                case "12": 
+                    break;
+                case "13": 
+                    break;
+                case "14": 
+                    break;
+                case "21": 
+                    break;
+                case "22": 
+                    break;
+                case "23": 
+                    break;
+                case "24": 
+                    break;
+                case "31": 
+                    break;
+                case "32": 
+                    break;
+                case "33": 
+                    break;
+                case "34": 
+                    break;
+                case "41": 
+                    break;
+                case "42": 
+                    break;
+                case "43": 
+                    break;
+                case "44": 
+                    break;
+                default:
+                    MessageBox.Show("Pogresan ID proizvoda!");
+                    rtbIdProizvoda.Text = "";
+                    break;
+            }
+        }
+
+        // Dugme za ubacivanje novca jedan handler
+        private void btnNovac_Click(object sender, EventArgs e)
+        {
+            ubacenNovac += Convert.ToInt32(((Button)sender).Text);
+            rtbUbacenNovac.Text = ubacenNovac.ToString();
+            rtbKasa.Text += $" {((Button)sender).Text}";
+            rtbTransakcije.Text += $"Ubacio sam {((Button)sender).Text} dinara.\n";
+            novcanice.Add(Convert.ToInt32(((Button)sender).Text));
+        }
+
+        private void confirm_pswd_Click(object sender, EventArgs e)
+        {
+            if (txtLozinka.Text == adminPswd)
+            {
+                pnlAdmin.Visible = true;
+                pnlKasa.Visible = true;
+            }
+
+            else
+            {
+                txtLozinka.Text = "";
+                MessageBox.Show("Pogresna lozinka!");
+            }
+        }
+
+        private void rtbTransakcije_TextChanged(object sender, EventArgs e)
+        {
 
         }
+        #region GreedyZaKusur
+        private List<int> novcanice = new List<int>();
+        private void btnKusur_Click(object sender, EventArgs e)
+        {
+            novcanice.OrderByDescending(x => x);
+            int[] uKasi = new int[] { 0, 0, 0, 0, 0, 0 };
+            for (int i = 0; i < novcanice.Count; i++)
+            {
+                switch(novcanice[i])
+                {
+                    case 10:
+                        uKasi[0]++;
+                        break;
+                    case 20:
+                        uKasi[1]++;
+                        break;
+                    case 50:
+                        uKasi[2]++;
+                        break;
+                    case 100:
+                        uKasi[3]++;
+                        break;
+                    case 200:
+                        uKasi[4]++;
+                        break;
+                    case 500:
+                        uKasi[5]++;
+                        break;
+                }
+            }
+        }
+        #endregion
 
         #region Stil (izgled forme)
 
         // Paleta boja na jednom mestu, da bi se lako menjala.
-        private static readonly Color BojaPozadine   = Color.FromArgb(24, 26, 38);
-        private static readonly Color BojaPanela     = Color.FromArgb(36, 40, 58);
-        private static readonly Color BojaPolja      = Color.FromArgb(18, 20, 30);
+        private static readonly Color BojaPozadine   = Color.FromArgb(0, 0, 0);
+        private static readonly Color BojaPanela     = Color.FromArgb(20, 20, 20);
+        private static readonly Color BojaPolja      = Color.FromArgb(10, 10, 10);
         private static readonly Color BojaTeksta     = Color.FromArgb(235, 238, 245);
-        private static readonly Color BojaTasta      = Color.FromArgb(58, 64, 92);
+        private static readonly Color BojaTasta      = Color.FromArgb(45, 45, 45);
         private static readonly Color BojaOk         = Color.FromArgb(46, 160, 90);
         private static readonly Color BojaObrisi     = Color.FromArgb(205, 70, 70);
         private static readonly Color BojaNovca      = Color.FromArgb(230, 170, 40);
@@ -107,10 +176,13 @@ namespace ProjekatAutomat_VM
 
             foreach (Panel p in new[] { pnlKupac, pnlKasa, pnlAdmin })
             {
-                p.BackColor = BojaPanela;
-                ZaobliUglove(p, 16);
+                // Panel ima boju forme, a zaobljeni pravougaonik crtamo sami (glatke ivice)
+                p.BackColor = BojaPozadine;
+                p.Paint += Panel_Paint;
             }
 
+            lblUnesiId.BackColor = Color.Transparent;
+            lblUbaciNovac.BackColor = Color.Transparent;
             lblUnesiId.ForeColor = BojaTeksta;
             lblUbaciNovac.ForeColor = BojaTeksta;
             lblUnesiId.Font = new Font("Segoe UI Semibold", 10F);
@@ -138,9 +210,10 @@ namespace ProjekatAutomat_VM
             {
                 StilizujDugme(b, BojaAdmina, 9F);
             }
+            StilizujDugme(confirm_pswd, BojaAdmina, 9F);
 
             // Ekrani (displeji)
-            foreach (RichTextBox r in new[] { rtbIdProizvoda, rtbUbacenNovac, rtbKusur, rtbKasa })
+            foreach (RichTextBox r in new[] { rtbIdProizvoda, rtbUbacenNovac, rtbKusur, rtbKasa, rtbTransakcije })
             {
                 r.BackColor = BojaPolja;
                 r.ForeColor = Color.FromArgb(120, 230, 160);
@@ -175,11 +248,37 @@ namespace ProjekatAutomat_VM
             b.FlatAppearance.BorderSize = 0;
             b.BackColor = boja;
             b.ForeColor = Color.White;
-            b.FlatAppearance.MouseOverBackColor = ControlPaint.Light(boja, 0.3f);
-            b.FlatAppearance.MouseDownBackColor = ControlPaint.Dark(boja, 0.1f);
             b.Font = new Font("Segoe UI Semibold", velicinaFonta);
             b.Cursor = Cursors.Hand;
-            ZaobliUglove(b, 12);
+
+            // Dugme crtamo sami, sa anti-aliasingom, da ivice budu glatke.
+            bool misIznad = false, pritisnuto = false;
+            b.MouseEnter += (s, e) => { misIznad = true; b.Invalidate(); };
+            b.MouseLeave += (s, e) => { misIznad = false; pritisnuto = false; b.Invalidate(); };
+            b.MouseDown += (s, e) => { pritisnuto = true; b.Invalidate(); };
+            b.MouseUp += (s, e) => { pritisnuto = false; b.Invalidate(); };
+
+            b.Paint += (s, e) =>
+            {
+                Graphics g = e.Graphics;
+                g.SmoothingMode = System.Drawing.Drawing2D.SmoothingMode.AntiAlias;
+                g.PixelOffsetMode = System.Drawing.Drawing2D.PixelOffsetMode.HighQuality;
+
+                // Uglovi van zaobljenja dobijaju boju podloge (panela ili forme)
+                g.Clear(b.Parent is Panel ? BojaPanela : BojaPozadine);
+
+                Color c = pritisnuto ? ControlPaint.Dark(boja, 0.1f)
+                        : misIznad ? ControlPaint.Light(boja, 0.3f)
+                        : boja;
+                using (var putanja = ZaobljenaPutanja(new RectangleF(0.5f, 0.5f, b.Width - 1f, b.Height - 1f), 10))
+                using (var cetka = new SolidBrush(c))
+                {
+                    g.FillPath(cetka, putanja);
+                }
+
+                TextRenderer.DrawText(g, b.Text, b.Font, b.ClientRectangle, b.ForeColor,
+                    TextFormatFlags.HorizontalCenter | TextFormatFlags.VerticalCenter | TextFormatFlags.WordBreak);
+            };
         }
 
         private void StilizujPolje(TextBox t)
@@ -190,28 +289,32 @@ namespace ProjekatAutomat_VM
             t.TextAlign = HorizontalAlignment.Center;
         }
 
-        // Zaobljava uglove kontrole tako sto joj postavlja Region (oblik)
-        // napravljen od pravougaonika sa zaobljenim uglovima.
-        private static void ZaobliUglove(Control c, int radijus)
+        private void Panel_Paint(object sender, PaintEventArgs e)
         {
-            void Primeni()
+            var p = (Panel)sender;
+            e.Graphics.SmoothingMode = System.Drawing.Drawing2D.SmoothingMode.AntiAlias;
+            using (var putanja = ZaobljenaPutanja(new RectangleF(0.5f, 0.5f, p.Width - 1f, p.Height - 1f), 16))
+            using (var cetka = new SolidBrush(BojaPanela))
             {
-                int d = radijus * 2;
-                var r = new Rectangle(0, 0, c.Width, c.Height);
-                var putanja = new System.Drawing.Drawing2D.GraphicsPath();
-                putanja.AddArc(r.X, r.Y, d, d, 180, 90);
-                putanja.AddArc(r.Right - d, r.Y, d, d, 270, 90);
-                putanja.AddArc(r.Right - d, r.Bottom - d, d, d, 0, 90);
-                putanja.AddArc(r.X, r.Bottom - d, d, d, 90, 90);
-                putanja.CloseFigure();
-                c.Region?.Dispose();
-                c.Region = new Region(putanja);
+                e.Graphics.FillPath(cetka, putanja);
             }
+        }
 
-            Primeni();
-            c.Resize += (s, e) => Primeni();
+        // Pravougaonik sa zaobljenim uglovima, poluprecnika "radijus".
+        private static System.Drawing.Drawing2D.GraphicsPath ZaobljenaPutanja(RectangleF r, float radijus)
+        {
+            float d = radijus * 2;
+            var putanja = new System.Drawing.Drawing2D.GraphicsPath();
+            putanja.AddArc(r.X, r.Y, d, d, 180, 90);
+            putanja.AddArc(r.Right - d, r.Y, d, d, 270, 90);
+            putanja.AddArc(r.Right - d, r.Bottom - d, d, d, 0, 90);
+            putanja.AddArc(r.X, r.Bottom - d, d, d, 90, 90);
+            putanja.CloseFigure();
+            return putanja;
         }
 
         #endregion
+
+        
     }
 }
