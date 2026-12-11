@@ -18,72 +18,67 @@ namespace ProjekatAutomat_VM
             PrimeniStil();
         }
 
-        private void textBox1_TextChanged(object sender, EventArgs e)
+        private void txtAdminIdProizvoda_TextChanged(object sender, EventArgs e)
         {
 
         }
 
-        private void textBox26_TextChanged(object sender, EventArgs e)
+        private void btnCifra1_Click(object sender, EventArgs e)
         {
-
+            rtbIdProizvoda.Text = rtbIdProizvoda.Text + "1";
         }
 
-        private void button1_Click(object sender, EventArgs e)
+        private void btnCifra2_Click(object sender, EventArgs e)
         {
-            id_box.Text = id_box.Text + "1";
-        }
-
-        private void button2_Click(object sender, EventArgs e)
-        {
-            id_box.Text = id_box.Text + "2";
+            rtbIdProizvoda.Text = rtbIdProizvoda.Text + "2";
         }
         
-        private void button3_Click(object sender, EventArgs e)
+        private void btnCifra3_Click(object sender, EventArgs e)
         {
-            id_box.Text = id_box.Text + "3";
+            rtbIdProizvoda.Text = rtbIdProizvoda.Text + "3";
         }
 
-        private void button4_Click(object sender, EventArgs e)
+        private void btnCifra4_Click(object sender, EventArgs e)
         {
-            id_box.Text = id_box.Text + "4";
+            rtbIdProizvoda.Text = rtbIdProizvoda.Text + "4";
         }
 
-        private void button5_Click(object sender, EventArgs e)
+        private void btnCifra5_Click(object sender, EventArgs e)
         {
-            id_box.Text = id_box.Text + "5";
+            rtbIdProizvoda.Text = rtbIdProizvoda.Text + "5";
         }
 
-        private void button6_Click(object sender, EventArgs e)
+        private void btnCifra6_Click(object sender, EventArgs e)
         {
-            id_box.Text = id_box.Text + "6";
+            rtbIdProizvoda.Text = rtbIdProizvoda.Text + "6";
         }   
 
-        private void button7_Click(object sender, EventArgs e)
+        private void btnCifra7_Click(object sender, EventArgs e)
         {
-            id_box.Text = id_box.Text + "7";
+            rtbIdProizvoda.Text = rtbIdProizvoda.Text + "7";
         }
 
-        private void button8_Click(object sender, EventArgs e)
+        private void btnCifra8_Click(object sender, EventArgs e)
         {
-            id_box.Text = id_box.Text + "8";
+            rtbIdProizvoda.Text = rtbIdProizvoda.Text + "8";
         }
 
-        private void button9_Click(object sender, EventArgs e)
+        private void btnCifra9_Click(object sender, EventArgs e)
         {
-            id_box.Text = id_box.Text + "9";
+            rtbIdProizvoda.Text = rtbIdProizvoda.Text + "9";
         }
 
-        private void button0_Click(object sender, EventArgs e)
+        private void btnCifra0_Click(object sender, EventArgs e)
         {
-            id_box.Text = id_box.Text + "0";
+            rtbIdProizvoda.Text = rtbIdProizvoda.Text + "0";
         }
 
-        private void button10_Click(object sender, EventArgs e)
+        private void btnObrisiId_Click(object sender, EventArgs e)
         {
-            id_box.Text = "";
+            rtbIdProizvoda.Text = "";
         }
 
-        private void button12_Click(object sender, EventArgs e)
+        private void btnOkId_Click(object sender, EventArgs e)
         {
 
         }
@@ -110,42 +105,42 @@ namespace ProjekatAutomat_VM
             Font = new Font("Segoe UI", 9F);
             StartPosition = FormStartPosition.CenterScreen;
 
-            foreach (Panel p in new[] { panel1, panel2, panel3 })
+            foreach (Panel p in new[] { pnlKupac, pnlKasa, pnlAdmin })
             {
                 p.BackColor = BojaPanela;
                 ZaobliUglove(p, 16);
             }
 
-            label1.ForeColor = BojaTeksta;
-            label2.ForeColor = BojaTeksta;
-            label1.Font = new Font("Segoe UI Semibold", 10F);
-            label2.Font = new Font("Segoe UI Semibold", 10F);
+            lblUnesiId.ForeColor = BojaTeksta;
+            lblUbaciNovac.ForeColor = BojaTeksta;
+            lblUnesiId.Font = new Font("Segoe UI Semibold", 10F);
+            lblUbaciNovac.Font = new Font("Segoe UI Semibold", 10F);
 
             // Tastatura za ID
-            foreach (Button b in new[] { button1, button2, button3, button4, button5,
-                                         button6, button7, button8, button9, button11 })
+            foreach (Button b in new[] { btnCifra1, btnCifra2, btnCifra3, btnCifra4, btnCifra5,
+                                         btnCifra6, btnCifra7, btnCifra8, btnCifra9, btnCifra0 })
             {
                 StilizujDugme(b, BojaTasta, 14F);
             }
-            StilizujDugme(ok_id, BojaOk, 11F);
-            StilizujDugme(clear_id, BojaObrisi, 8F);
+            StilizujDugme(btnOkId, BojaOk, 11F);
+            StilizujDugme(btnObrisiId, BojaObrisi, 8F);
 
             // Novcanice
-            foreach (Button b in new[] { button13, button14, button15, button16, button17, button18 })
+            foreach (Button b in new[] { btnNovac10, btnNovac20, btnNovac50, btnNovac100, btnNovac200, btnNovac500 })
             {
                 StilizujDugme(b, BojaNovca, 11F);
                 b.ForeColor = Color.FromArgb(40, 30, 10);
             }
-            StilizujDugme(button19, BojaKusura, 11F);
+            StilizujDugme(btnKusur, BojaKusura, 11F);
 
             // Admin panel
-            foreach (Button b in new[] { button20, button21, button23 })
+            foreach (Button b in new[] { btnIzvadiNovac, btnNapuniAutomat, btnDodajProizvod })
             {
                 StilizujDugme(b, BojaAdmina, 9F);
             }
 
             // Ekrani (displeji)
-            foreach (RichTextBox r in new[] { id_box, richTextBox2, richTextBox3, richTextBox4 })
+            foreach (RichTextBox r in new[] { rtbIdProizvoda, rtbUbacenNovac, rtbKusur, rtbKasa })
             {
                 r.BackColor = BojaPolja;
                 r.ForeColor = Color.FromArgb(120, 230, 160);
@@ -154,24 +149,24 @@ namespace ProjekatAutomat_VM
             }
             // Iskljucen (Enabled = false) RichTextBox ignorise boje i uvek je siv,
             // zato ga pravimo samo za citanje: korisnik i dalje ne moze da kuca u njega.
-            id_box.Enabled = true;
-            id_box.ReadOnly = true;
-            id_box.TabStop = false;
-            id_box.Cursor = Cursors.Default;
-            id_box.Font = new Font("Consolas", 18F, FontStyle.Bold);
+            rtbIdProizvoda.Enabled = true;
+            rtbIdProizvoda.ReadOnly = true;
+            rtbIdProizvoda.TabStop = false;
+            rtbIdProizvoda.Cursor = Cursors.Default;
+            rtbIdProizvoda.Font = new Font("Consolas", 18F, FontStyle.Bold);
 
             // Mala polja preko slike i polja u admin panelu
             foreach (Control c in Controls)
             {
                 if (c is TextBox t) StilizujPolje(t);
             }
-            foreach (Control c in panel3.Controls)
+            foreach (Control c in pnlAdmin.Controls)
             {
                 if (c is TextBox t) StilizujPolje(t);
             }
 
             // Slika ima providnu pozadinu, pa kroz nju treba da se vidi boja forme
-            pictureBox1.BackColor = Color.Transparent;
+            picAutomat.BackColor = Color.Transparent;
         }
 
         private void StilizujDugme(Button b, Color boja, float velicinaFonta)
