@@ -29,563 +29,706 @@
         private void InitializeComponent()
         {
             this.backgroundWorker1 = new System.ComponentModel.BackgroundWorker();
-            this.panel1 = new System.Windows.Forms.Panel();
-            this.button19 = new System.Windows.Forms.Button();
-            this.richTextBox3 = new System.Windows.Forms.RichTextBox();
-            this.richTextBox2 = new System.Windows.Forms.RichTextBox();
-            this.button18 = new System.Windows.Forms.Button();
-            this.button17 = new System.Windows.Forms.Button();
-            this.button16 = new System.Windows.Forms.Button();
-            this.button15 = new System.Windows.Forms.Button();
-            this.button14 = new System.Windows.Forms.Button();
-            this.button13 = new System.Windows.Forms.Button();
-            this.id_box = new System.Windows.Forms.RichTextBox();
-            this.label2 = new System.Windows.Forms.Label();
-            this.label1 = new System.Windows.Forms.Label();
-            this.ok_id = new System.Windows.Forms.Button();
-            this.button11 = new System.Windows.Forms.Button();
-            this.clear_id = new System.Windows.Forms.Button();
-            this.button9 = new System.Windows.Forms.Button();
-            this.button8 = new System.Windows.Forms.Button();
-            this.button7 = new System.Windows.Forms.Button();
-            this.button6 = new System.Windows.Forms.Button();
-            this.button5 = new System.Windows.Forms.Button();
-            this.button4 = new System.Windows.Forms.Button();
-            this.button3 = new System.Windows.Forms.Button();
-            this.button2 = new System.Windows.Forms.Button();
-            this.button1 = new System.Windows.Forms.Button();
-            this.panel2 = new System.Windows.Forms.Panel();
-            this.richTextBox4 = new System.Windows.Forms.RichTextBox();
-            this.panel3 = new System.Windows.Forms.Panel();
-            this.textBox17 = new System.Windows.Forms.TextBox();
-            this.textBox27 = new System.Windows.Forms.TextBox();
-            this.button23 = new System.Windows.Forms.Button();
-            this.textBox26 = new System.Windows.Forms.TextBox();
-            this.button21 = new System.Windows.Forms.Button();
-            this.button20 = new System.Windows.Forms.Button();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.textBox1 = new System.Windows.Forms.TextBox();
-            this.textBox2 = new System.Windows.Forms.TextBox();
-            this.textBox3 = new System.Windows.Forms.TextBox();
-            this.textBox4 = new System.Windows.Forms.TextBox();
-            this.textBox5 = new System.Windows.Forms.TextBox();
-            this.textBox6 = new System.Windows.Forms.TextBox();
-            this.textBox7 = new System.Windows.Forms.TextBox();
-            this.textBox8 = new System.Windows.Forms.TextBox();
-            this.textBox9 = new System.Windows.Forms.TextBox();
-            this.textBox10 = new System.Windows.Forms.TextBox();
-            this.textBox11 = new System.Windows.Forms.TextBox();
-            this.textBox12 = new System.Windows.Forms.TextBox();
-            this.textBox13 = new System.Windows.Forms.TextBox();
-            this.textBox14 = new System.Windows.Forms.TextBox();
-            this.textBox15 = new System.Windows.Forms.TextBox();
-            this.textBox16 = new System.Windows.Forms.TextBox();
-            this.textBox25 = new System.Windows.Forms.TextBox();
-            this.panel1.SuspendLayout();
-            this.panel2.SuspendLayout();
-            this.panel3.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            this.pnlKupac = new System.Windows.Forms.Panel();
+            this.btnKusur = new System.Windows.Forms.Button();
+            this.rtbKusur = new System.Windows.Forms.RichTextBox();
+            this.rtbUbacenNovac = new System.Windows.Forms.RichTextBox();
+            this.btnNovac500 = new System.Windows.Forms.Button();
+            this.btnNovac200 = new System.Windows.Forms.Button();
+            this.btnNovac100 = new System.Windows.Forms.Button();
+            this.btnNovac50 = new System.Windows.Forms.Button();
+            this.btnNovac20 = new System.Windows.Forms.Button();
+            this.btnNovac10 = new System.Windows.Forms.Button();
+            this.rtbIdProizvoda = new System.Windows.Forms.RichTextBox();
+            this.lblUbaciNovac = new System.Windows.Forms.Label();
+            this.lblUnesiId = new System.Windows.Forms.Label();
+            this.btnOkId = new System.Windows.Forms.Button();
+            this.btnCifra0 = new System.Windows.Forms.Button();
+            this.btnObrisiId = new System.Windows.Forms.Button();
+            this.btnCifra9 = new System.Windows.Forms.Button();
+            this.btnCifra8 = new System.Windows.Forms.Button();
+            this.btnCifra7 = new System.Windows.Forms.Button();
+            this.btnCifra6 = new System.Windows.Forms.Button();
+            this.btnCifra5 = new System.Windows.Forms.Button();
+            this.btnCifra4 = new System.Windows.Forms.Button();
+            this.btnCifra3 = new System.Windows.Forms.Button();
+            this.btnCifra2 = new System.Windows.Forms.Button();
+            this.btnCifra1 = new System.Windows.Forms.Button();
+            this.pnlKasa = new System.Windows.Forms.Panel();
+            this.rtbKasa = new System.Windows.Forms.RichTextBox();
+            this.pnlAdmin = new System.Windows.Forms.Panel();
+            this.txtLozinka = new System.Windows.Forms.TextBox();
+            this.txtAdminKolicina = new System.Windows.Forms.TextBox();
+            this.btnDodajProizvod = new System.Windows.Forms.Button();
+            this.txtAdminIdProizvoda = new System.Windows.Forms.TextBox();
+            this.btnNapuniAutomat = new System.Windows.Forms.Button();
+            this.btnIzvadiNovac = new System.Windows.Forms.Button();
+            this.picAutomat = new System.Windows.Forms.PictureBox();
+            this.txtProizvod11 = new System.Windows.Forms.TextBox();
+            this.txtProizvod12 = new System.Windows.Forms.TextBox();
+            this.txtProizvod13 = new System.Windows.Forms.TextBox();
+            this.txtProizvod14 = new System.Windows.Forms.TextBox();
+            this.txtProizvod21 = new System.Windows.Forms.TextBox();
+            this.txtProizvod22 = new System.Windows.Forms.TextBox();
+            this.txtProizvod23 = new System.Windows.Forms.TextBox();
+            this.txtProizvod24 = new System.Windows.Forms.TextBox();
+            this.txtProizvod44 = new System.Windows.Forms.TextBox();
+            this.txtProizvod43 = new System.Windows.Forms.TextBox();
+            this.txtProizvod42 = new System.Windows.Forms.TextBox();
+            this.txtProizvod41 = new System.Windows.Forms.TextBox();
+            this.txtProizvod34 = new System.Windows.Forms.TextBox();
+            this.txtProizvod33 = new System.Windows.Forms.TextBox();
+            this.txtProizvod32 = new System.Windows.Forms.TextBox();
+            this.txtProizvod31 = new System.Windows.Forms.TextBox();
+            this.txtIzlaz = new System.Windows.Forms.TextBox();
+            this.pnlKupac.SuspendLayout();
+            this.pnlKasa.SuspendLayout();
+            this.pnlAdmin.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picAutomat)).BeginInit();
             this.SuspendLayout();
             // 
-            // panel1
-            // 
-            this.panel1.Controls.Add(this.button19);
-            this.panel1.Controls.Add(this.richTextBox3);
-            this.panel1.Controls.Add(this.richTextBox2);
-            this.panel1.Controls.Add(this.button18);
-            this.panel1.Controls.Add(this.button17);
-            this.panel1.Controls.Add(this.button16);
-            this.panel1.Controls.Add(this.button15);
-            this.panel1.Controls.Add(this.button14);
-            this.panel1.Controls.Add(this.button13);
-            this.panel1.Controls.Add(this.id_box);
-            this.panel1.Controls.Add(this.label2);
-            this.panel1.Controls.Add(this.label1);
-            this.panel1.Controls.Add(this.ok_id);
-            this.panel1.Controls.Add(this.button11);
-            this.panel1.Controls.Add(this.clear_id);
-            this.panel1.Controls.Add(this.button9);
-            this.panel1.Controls.Add(this.button8);
-            this.panel1.Controls.Add(this.button7);
-            this.panel1.Controls.Add(this.button6);
-            this.panel1.Controls.Add(this.button5);
-            this.panel1.Controls.Add(this.button4);
-            this.panel1.Controls.Add(this.button3);
-            this.panel1.Controls.Add(this.button2);
-            this.panel1.Controls.Add(this.button1);
-            this.panel1.Location = new System.Drawing.Point(23, 22);
-            this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(260, 516);
-            this.panel1.TabIndex = 0;
-            // 
-            // button19
-            // 
-            this.button19.Location = new System.Drawing.Point(144, 337);
-            this.button19.Name = "button19";
-            this.button19.Size = new System.Drawing.Size(104, 40);
-            this.button19.TabIndex = 24;
-            this.button19.Text = "kusur";
-            this.button19.UseVisualStyleBackColor = true;
-            // 
-            // richTextBox3
-            // 
-            this.richTextBox3.Location = new System.Drawing.Point(143, 408);
-            this.richTextBox3.Name = "richTextBox3";
-            this.richTextBox3.Size = new System.Drawing.Size(105, 60);
-            this.richTextBox3.TabIndex = 23;
-            this.richTextBox3.Text = "";
-            // 
-            // richTextBox2
-            // 
-            this.richTextBox2.Location = new System.Drawing.Point(143, 254);
-            this.richTextBox2.Name = "richTextBox2";
-            this.richTextBox2.Size = new System.Drawing.Size(105, 47);
-            this.richTextBox2.TabIndex = 22;
-            this.richTextBox2.Text = "";
-            // 
-            // button18
-            // 
-            this.button18.Location = new System.Drawing.Point(16, 439);
-            this.button18.Name = "button18";
-            this.button18.Size = new System.Drawing.Size(103, 31);
-            this.button18.TabIndex = 21;
-            this.button18.Text = "500";
-            this.button18.UseVisualStyleBackColor = true;
-            // 
-            // button17
-            // 
-            this.button17.Location = new System.Drawing.Point(16, 402);
-            this.button17.Name = "button17";
-            this.button17.Size = new System.Drawing.Size(103, 31);
-            this.button17.TabIndex = 20;
-            this.button17.Text = "200";
-            this.button17.UseVisualStyleBackColor = true;
-            // 
-            // button16
-            // 
-            this.button16.Location = new System.Drawing.Point(16, 365);
-            this.button16.Name = "button16";
-            this.button16.Size = new System.Drawing.Size(103, 31);
-            this.button16.TabIndex = 19;
-            this.button16.Text = "100";
-            this.button16.UseVisualStyleBackColor = true;
-            // 
-            // button15
-            // 
-            this.button15.Location = new System.Drawing.Point(16, 328);
-            this.button15.Name = "button15";
-            this.button15.Size = new System.Drawing.Size(103, 31);
-            this.button15.TabIndex = 18;
-            this.button15.Text = "50";
-            this.button15.UseVisualStyleBackColor = true;
-            // 
-            // button14
-            // 
-            this.button14.Location = new System.Drawing.Point(16, 291);
-            this.button14.Name = "button14";
-            this.button14.Size = new System.Drawing.Size(103, 31);
-            this.button14.TabIndex = 17;
-            this.button14.Text = "20";
-            this.button14.UseVisualStyleBackColor = true;
-            // 
-            // button13
-            // 
-            this.button13.Location = new System.Drawing.Point(16, 254);
-            this.button13.Name = "button13";
-            this.button13.Size = new System.Drawing.Size(103, 31);
-            this.button13.TabIndex = 16;
-            this.button13.Text = "10";
-            this.button13.UseVisualStyleBackColor = true;
-            // 
-            // id_box
-            // 
-            this.id_box.AccessibleName = "id_box";
-            this.id_box.Enabled = false;
-            this.id_box.HideSelection = false;
-            this.id_box.Location = new System.Drawing.Point(166, 17);
-            this.id_box.Name = "id_box";
-            this.id_box.Size = new System.Drawing.Size(82, 50);
-            this.id_box.TabIndex = 15;
-            this.id_box.Text = "";
-            // 
-            // label2
-            // 
-            this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(16, 238);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(68, 13);
-            this.label2.TabIndex = 13;
-            this.label2.Text = "Ubaci novac";
-            // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(16, 4);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(94, 13);
-            this.label1.TabIndex = 12;
-            this.label1.Text = "Unesi id proizvoda";
-            // 
-            // ok_id
-            // 
-            this.ok_id.Location = new System.Drawing.Point(116, 185);
-            this.ok_id.Name = "ok_id";
-            this.ok_id.Size = new System.Drawing.Size(44, 50);
-            this.ok_id.TabIndex = 11;
-            this.ok_id.Text = "ok";
-            this.ok_id.UseVisualStyleBackColor = true;
-            this.ok_id.Click += new System.EventHandler(this.button12_Click);
-            // 
-            // button11
-            // 
-            this.button11.Location = new System.Drawing.Point(66, 185);
-            this.button11.Name = "button11";
-            this.button11.Size = new System.Drawing.Size(44, 50);
-            this.button11.TabIndex = 10;
-            this.button11.Text = "0";
-            this.button11.UseVisualStyleBackColor = true;
-            // 
-            // clear_id
-            // 
-            this.clear_id.Location = new System.Drawing.Point(16, 185);
-            this.clear_id.Name = "clear_id";
-            this.clear_id.Size = new System.Drawing.Size(44, 50);
-            this.clear_id.TabIndex = 9;
-            this.clear_id.Text = "obrisi";
-            this.clear_id.UseVisualStyleBackColor = true;
-            this.clear_id.Click += new System.EventHandler(this.button10_Click);
-            // 
-            // button9
-            // 
-            this.button9.Location = new System.Drawing.Point(116, 129);
-            this.button9.Name = "button9";
-            this.button9.Size = new System.Drawing.Size(44, 50);
-            this.button9.TabIndex = 8;
-            this.button9.Text = "9";
-            this.button9.UseVisualStyleBackColor = true;
-            // 
-            // button8
-            // 
-            this.button8.Location = new System.Drawing.Point(66, 129);
-            this.button8.Name = "button8";
-            this.button8.Size = new System.Drawing.Size(44, 50);
-            this.button8.TabIndex = 7;
-            this.button8.Text = "8";
-            this.button8.UseVisualStyleBackColor = true;
-            // 
-            // button7
-            // 
-            this.button7.Location = new System.Drawing.Point(16, 129);
-            this.button7.Name = "button7";
-            this.button7.Size = new System.Drawing.Size(44, 50);
-            this.button7.TabIndex = 6;
-            this.button7.Text = "7";
-            this.button7.UseVisualStyleBackColor = true;
-            // 
-            // button6
-            // 
-            this.button6.Location = new System.Drawing.Point(116, 73);
-            this.button6.Name = "button6";
-            this.button6.Size = new System.Drawing.Size(44, 50);
-            this.button6.TabIndex = 5;
-            this.button6.Text = "6";
-            this.button6.UseVisualStyleBackColor = true;
-            // 
-            // button5
-            // 
-            this.button5.Location = new System.Drawing.Point(66, 73);
-            this.button5.Name = "button5";
-            this.button5.Size = new System.Drawing.Size(44, 50);
-            this.button5.TabIndex = 4;
-            this.button5.Text = "5";
-            this.button5.UseVisualStyleBackColor = true;
-            // 
-            // button4
-            // 
-            this.button4.Location = new System.Drawing.Point(16, 73);
-            this.button4.Name = "button4";
-            this.button4.Size = new System.Drawing.Size(44, 50);
-            this.button4.TabIndex = 3;
-            this.button4.Text = "4";
-            this.button4.UseVisualStyleBackColor = true;
-            // 
-            // button3
-            // 
-            this.button3.Location = new System.Drawing.Point(116, 17);
-            this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(44, 50);
-            this.button3.TabIndex = 2;
-            this.button3.Text = "3";
-            this.button3.UseVisualStyleBackColor = true;
-            // 
-            // button2
-            // 
-            this.button2.Location = new System.Drawing.Point(66, 17);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(44, 50);
-            this.button2.TabIndex = 1;
-            this.button2.Text = "2";
-            this.button2.UseVisualStyleBackColor = true;
-            this.button2.Click += new System.EventHandler(this.button2_Click);
-            // 
-            // button1
-            // 
-            this.button1.Cursor = System.Windows.Forms.Cursors.UpArrow;
-            this.button1.ForeColor = System.Drawing.Color.Black;
-            this.button1.Location = new System.Drawing.Point(16, 17);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(44, 50);
-            this.button1.TabIndex = 0;
-            this.button1.Text = "1";
-            this.button1.UseVisualStyleBackColor = true;
-            this.button1.Click += new System.EventHandler(this.button1_Click);
-            // 
-            // panel2
-            // 
-            this.panel2.Controls.Add(this.richTextBox4);
-            this.panel2.Location = new System.Drawing.Point(701, 27);
-            this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(561, 186);
-            this.panel2.TabIndex = 1;
-            // 
-            // richTextBox4
-            // 
-            this.richTextBox4.Location = new System.Drawing.Point(19, 28);
-            this.richTextBox4.Name = "richTextBox4";
-            this.richTextBox4.Size = new System.Drawing.Size(522, 140);
-            this.richTextBox4.TabIndex = 0;
-            this.richTextBox4.Text = "Kasa, broj transakcija";
-            // 
-            // panel3
-            // 
-            this.panel3.Controls.Add(this.textBox17);
-            this.panel3.Controls.Add(this.textBox27);
-            this.panel3.Controls.Add(this.button23);
-            this.panel3.Controls.Add(this.textBox26);
-            this.panel3.Controls.Add(this.button21);
-            this.panel3.Controls.Add(this.button20);
-            this.panel3.Location = new System.Drawing.Point(701, 245);
-            this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(560, 293);
-            this.panel3.TabIndex = 2;
-            // 
-            // textBox17
-            // 
-            this.textBox17.Location = new System.Drawing.Point(296, 40);
-            this.textBox17.Name = "textBox17";
-            this.textBox17.Size = new System.Drawing.Size(245, 20);
-            this.textBox17.TabIndex = 6;
-            this.textBox17.Text = "password";
-            // 
-            // textBox27
-            // 
-            this.textBox27.Location = new System.Drawing.Point(18, 148);
-            this.textBox27.Name = "textBox27";
-            this.textBox27.Size = new System.Drawing.Size(69, 20);
-            this.textBox27.TabIndex = 5;
-            this.textBox27.Text = "kolicina";
-            // 
-            // button23
-            // 
-            this.button23.Location = new System.Drawing.Point(120, 111);
-            this.button23.Name = "button23";
-            this.button23.Size = new System.Drawing.Size(79, 57);
-            this.button23.TabIndex = 4;
-            this.button23.Text = "Dodaj proizvod";
-            this.button23.UseVisualStyleBackColor = true;
-            // 
-            // textBox26
-            // 
-            this.textBox26.Location = new System.Drawing.Point(18, 111);
-            this.textBox26.Name = "textBox26";
-            this.textBox26.Size = new System.Drawing.Size(69, 20);
-            this.textBox26.TabIndex = 3;
-            this.textBox26.Text = "Id proizvoda";
-            this.textBox26.TextChanged += new System.EventHandler(this.textBox26_TextChanged);
-            // 
-            // button21
-            // 
-            this.button21.Location = new System.Drawing.Point(118, 20);
-            this.button21.Name = "button21";
-            this.button21.Size = new System.Drawing.Size(82, 56);
-            this.button21.TabIndex = 1;
-            this.button21.Text = "Napuni automat";
-            this.button21.UseVisualStyleBackColor = true;
-            // 
-            // button20
-            // 
-            this.button20.Location = new System.Drawing.Point(18, 18);
-            this.button20.Name = "button20";
-            this.button20.Size = new System.Drawing.Size(76, 59);
-            this.button20.TabIndex = 0;
-            this.button20.Text = "Izvadi novac";
-            this.button20.UseVisualStyleBackColor = true;
-            // 
-            // pictureBox1
-            // 
-            this.pictureBox1.BackgroundImage = global::ProjekatAutomat_VM.Properties.Resources.unnamed;
-            this.pictureBox1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.pictureBox1.Location = new System.Drawing.Point(335, 27);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(313, 511);
-            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox1.TabIndex = 3;
-            this.pictureBox1.TabStop = false;
-            this.pictureBox1.Visible = false;
-            // 
-            // textBox1
-            // 
-            this.textBox1.Location = new System.Drawing.Point(392, 140);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(43, 20);
-            this.textBox1.TabIndex = 4;
-            // 
-            // textBox2
-            // 
-            this.textBox2.Location = new System.Drawing.Point(441, 140);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(43, 20);
-            this.textBox2.TabIndex = 5;
-            // 
-            // textBox3
-            // 
-            this.textBox3.Location = new System.Drawing.Point(500, 140);
-            this.textBox3.Name = "textBox3";
-            this.textBox3.Size = new System.Drawing.Size(43, 20);
-            this.textBox3.TabIndex = 6;
-            // 
-            // textBox4
-            // 
-            this.textBox4.Location = new System.Drawing.Point(558, 140);
-            this.textBox4.Name = "textBox4";
-            this.textBox4.Size = new System.Drawing.Size(43, 20);
-            this.textBox4.TabIndex = 7;
-            // 
-            // textBox5
-            // 
-            this.textBox5.Location = new System.Drawing.Point(392, 207);
-            this.textBox5.Name = "textBox5";
-            this.textBox5.Size = new System.Drawing.Size(43, 20);
-            this.textBox5.TabIndex = 8;
-            // 
-            // textBox6
-            // 
-            this.textBox6.Location = new System.Drawing.Point(441, 207);
-            this.textBox6.Name = "textBox6";
-            this.textBox6.Size = new System.Drawing.Size(43, 20);
-            this.textBox6.TabIndex = 9;
-            // 
-            // textBox7
-            // 
-            this.textBox7.Location = new System.Drawing.Point(500, 207);
-            this.textBox7.Name = "textBox7";
-            this.textBox7.Size = new System.Drawing.Size(43, 20);
-            this.textBox7.TabIndex = 10;
-            // 
-            // textBox8
-            // 
-            this.textBox8.Location = new System.Drawing.Point(558, 207);
-            this.textBox8.Name = "textBox8";
-            this.textBox8.Size = new System.Drawing.Size(43, 20);
-            this.textBox8.TabIndex = 11;
-            // 
-            // textBox9
-            // 
-            this.textBox9.Location = new System.Drawing.Point(558, 398);
-            this.textBox9.Name = "textBox9";
-            this.textBox9.Size = new System.Drawing.Size(43, 20);
-            this.textBox9.TabIndex = 19;
-            // 
-            // textBox10
-            // 
-            this.textBox10.Location = new System.Drawing.Point(500, 398);
-            this.textBox10.Name = "textBox10";
-            this.textBox10.Size = new System.Drawing.Size(43, 20);
-            this.textBox10.TabIndex = 18;
-            // 
-            // textBox11
-            // 
-            this.textBox11.Location = new System.Drawing.Point(441, 397);
-            this.textBox11.Name = "textBox11";
-            this.textBox11.Size = new System.Drawing.Size(43, 20);
-            this.textBox11.TabIndex = 17;
-            // 
-            // textBox12
-            // 
-            this.textBox12.Location = new System.Drawing.Point(392, 397);
-            this.textBox12.Name = "textBox12";
-            this.textBox12.Size = new System.Drawing.Size(43, 20);
-            this.textBox12.TabIndex = 16;
-            // 
-            // textBox13
-            // 
-            this.textBox13.Location = new System.Drawing.Point(558, 302);
-            this.textBox13.Name = "textBox13";
-            this.textBox13.Size = new System.Drawing.Size(43, 20);
-            this.textBox13.TabIndex = 15;
-            // 
-            // textBox14
-            // 
-            this.textBox14.Location = new System.Drawing.Point(500, 300);
-            this.textBox14.Name = "textBox14";
-            this.textBox14.Size = new System.Drawing.Size(43, 20);
-            this.textBox14.TabIndex = 14;
-            // 
-            // textBox15
-            // 
-            this.textBox15.Location = new System.Drawing.Point(441, 300);
-            this.textBox15.Name = "textBox15";
-            this.textBox15.Size = new System.Drawing.Size(43, 20);
-            this.textBox15.TabIndex = 13;
-            // 
-            // textBox16
-            // 
-            this.textBox16.Location = new System.Drawing.Point(392, 300);
-            this.textBox16.Name = "textBox16";
-            this.textBox16.Size = new System.Drawing.Size(43, 20);
-            this.textBox16.TabIndex = 12;
-            // 
-            // textBox25
-            // 
-            this.textBox25.Location = new System.Drawing.Point(392, 461);
-            this.textBox25.Name = "textBox25";
-            this.textBox25.Size = new System.Drawing.Size(209, 20);
-            this.textBox25.TabIndex = 28;
+            // pnlKupac
+            // 
+            this.pnlKupac.Controls.Add(this.btnKusur);
+            this.pnlKupac.Controls.Add(this.rtbKusur);
+            this.pnlKupac.Controls.Add(this.rtbUbacenNovac);
+            this.pnlKupac.Controls.Add(this.btnNovac500);
+            this.pnlKupac.Controls.Add(this.btnNovac200);
+            this.pnlKupac.Controls.Add(this.btnNovac100);
+            this.pnlKupac.Controls.Add(this.btnNovac50);
+            this.pnlKupac.Controls.Add(this.btnNovac20);
+            this.pnlKupac.Controls.Add(this.btnNovac10);
+            this.pnlKupac.Controls.Add(this.rtbIdProizvoda);
+            this.pnlKupac.Controls.Add(this.lblUbaciNovac);
+            this.pnlKupac.Controls.Add(this.lblUnesiId);
+            this.pnlKupac.Controls.Add(this.btnOkId);
+            this.pnlKupac.Controls.Add(this.btnCifra0);
+            this.pnlKupac.Controls.Add(this.btnObrisiId);
+            this.pnlKupac.Controls.Add(this.btnCifra9);
+            this.pnlKupac.Controls.Add(this.btnCifra8);
+            this.pnlKupac.Controls.Add(this.btnCifra7);
+            this.pnlKupac.Controls.Add(this.btnCifra6);
+            this.pnlKupac.Controls.Add(this.btnCifra5);
+            this.pnlKupac.Controls.Add(this.btnCifra4);
+            this.pnlKupac.Controls.Add(this.btnCifra3);
+            this.pnlKupac.Controls.Add(this.btnCifra2);
+            this.pnlKupac.Controls.Add(this.btnCifra1);
+            this.pnlKupac.Location = new System.Drawing.Point(23, 22);
+            this.pnlKupac.Name = "pnlKupac";
+            this.pnlKupac.Size = new System.Drawing.Size(260, 516);
+            this.pnlKupac.TabIndex = 0;
+            // 
+            // btnKusur
+            // 
+            this.btnKusur.Location = new System.Drawing.Point(144, 337);
+            this.btnKusur.Name = "btnKusur";
+            this.btnKusur.Size = new System.Drawing.Size(104, 40);
+            this.btnKusur.TabIndex = 24;
+            this.btnKusur.Text = "kusur";
+            this.btnKusur.UseVisualStyleBackColor = true;
+            // 
+            // rtbKusur
+            // 
+            this.rtbKusur.Location = new System.Drawing.Point(143, 408);
+            this.rtbKusur.Name = "rtbKusur";
+            this.rtbKusur.Size = new System.Drawing.Size(105, 60);
+            this.rtbKusur.TabIndex = 23;
+            this.rtbKusur.Text = "";
+            // 
+            // rtbUbacenNovac
+            // 
+            this.rtbUbacenNovac.Location = new System.Drawing.Point(143, 254);
+            this.rtbUbacenNovac.Name = "rtbUbacenNovac";
+            this.rtbUbacenNovac.Size = new System.Drawing.Size(105, 47);
+            this.rtbUbacenNovac.TabIndex = 22;
+            this.rtbUbacenNovac.Text = "";
+            // 
+            // btnNovac500
+            // 
+            this.btnNovac500.Location = new System.Drawing.Point(16, 439);
+            this.btnNovac500.Name = "btnNovac500";
+            this.btnNovac500.Size = new System.Drawing.Size(103, 31);
+            this.btnNovac500.TabIndex = 21;
+            this.btnNovac500.Text = "500";
+            this.btnNovac500.UseVisualStyleBackColor = true;
+            // 
+            // btnNovac200
+            // 
+            this.btnNovac200.Location = new System.Drawing.Point(16, 402);
+            this.btnNovac200.Name = "btnNovac200";
+            this.btnNovac200.Size = new System.Drawing.Size(103, 31);
+            this.btnNovac200.TabIndex = 20;
+            this.btnNovac200.Text = "200";
+            this.btnNovac200.UseVisualStyleBackColor = true;
+            // 
+            // btnNovac100
+            // 
+            this.btnNovac100.Location = new System.Drawing.Point(16, 365);
+            this.btnNovac100.Name = "btnNovac100";
+            this.btnNovac100.Size = new System.Drawing.Size(103, 31);
+            this.btnNovac100.TabIndex = 19;
+            this.btnNovac100.Text = "100";
+            this.btnNovac100.UseVisualStyleBackColor = true;
+            // 
+            // btnNovac50
+            // 
+            this.btnNovac50.Location = new System.Drawing.Point(16, 328);
+            this.btnNovac50.Name = "btnNovac50";
+            this.btnNovac50.Size = new System.Drawing.Size(103, 31);
+            this.btnNovac50.TabIndex = 18;
+            this.btnNovac50.Text = "50";
+            this.btnNovac50.UseVisualStyleBackColor = true;
+            // 
+            // btnNovac20
+            // 
+            this.btnNovac20.Location = new System.Drawing.Point(16, 291);
+            this.btnNovac20.Name = "btnNovac20";
+            this.btnNovac20.Size = new System.Drawing.Size(103, 31);
+            this.btnNovac20.TabIndex = 17;
+            this.btnNovac20.Text = "20";
+            this.btnNovac20.UseVisualStyleBackColor = true;
+            // 
+            // btnNovac10
+            // 
+            this.btnNovac10.Location = new System.Drawing.Point(16, 254);
+            this.btnNovac10.Name = "btnNovac10";
+            this.btnNovac10.Size = new System.Drawing.Size(103, 31);
+            this.btnNovac10.TabIndex = 16;
+            this.btnNovac10.Text = "10";
+            this.btnNovac10.UseVisualStyleBackColor = true;
+            // 
+            // rtbIdProizvoda
+            // 
+            this.rtbIdProizvoda.AccessibleName = "rtbIdProizvoda";
+            this.rtbIdProizvoda.Enabled = false;
+            this.rtbIdProizvoda.HideSelection = false;
+            this.rtbIdProizvoda.Location = new System.Drawing.Point(166, 17);
+            this.rtbIdProizvoda.Name = "rtbIdProizvoda";
+            this.rtbIdProizvoda.Size = new System.Drawing.Size(82, 50);
+            this.rtbIdProizvoda.TabIndex = 15;
+            this.rtbIdProizvoda.Text = "";
+            // 
+            // lblUbaciNovac
+            // 
+            this.lblUbaciNovac.AutoSize = true;
+            this.lblUbaciNovac.Location = new System.Drawing.Point(16, 238);
+            this.lblUbaciNovac.Name = "lblUbaciNovac";
+            this.lblUbaciNovac.Size = new System.Drawing.Size(68, 13);
+            this.lblUbaciNovac.TabIndex = 13;
+            this.lblUbaciNovac.Text = "Ubaci novac";
+            // 
+            // lblUnesiId
+            // 
+            this.lblUnesiId.AutoSize = true;
+            this.lblUnesiId.Location = new System.Drawing.Point(16, 4);
+            this.lblUnesiId.Name = "lblUnesiId";
+            this.lblUnesiId.Size = new System.Drawing.Size(94, 13);
+            this.lblUnesiId.TabIndex = 12;
+            this.lblUnesiId.Text = "Unesi id proizvoda";
+            // 
+            // btnOkId
+            // 
+            this.btnOkId.Location = new System.Drawing.Point(116, 185);
+            this.btnOkId.Name = "btnOkId";
+            this.btnOkId.Size = new System.Drawing.Size(44, 50);
+            this.btnOkId.TabIndex = 11;
+            this.btnOkId.Text = "ok";
+            this.btnOkId.UseVisualStyleBackColor = true;
+            this.btnOkId.Click += new System.EventHandler(this.btnOkId_Click);
+            // 
+            // btnCifra0
+            // 
+            this.btnCifra0.Location = new System.Drawing.Point(66, 185);
+            this.btnCifra0.Name = "btnCifra0";
+            this.btnCifra0.Size = new System.Drawing.Size(44, 50);
+            this.btnCifra0.TabIndex = 10;
+            this.btnCifra0.Text = "0";
+            this.btnCifra0.UseVisualStyleBackColor = true;
+            // 
+            // btnObrisiId
+            // 
+            this.btnObrisiId.Location = new System.Drawing.Point(16, 185);
+            this.btnObrisiId.Name = "btnObrisiId";
+            this.btnObrisiId.Size = new System.Drawing.Size(44, 50);
+            this.btnObrisiId.TabIndex = 9;
+            this.btnObrisiId.Text = "obrisi";
+            this.btnObrisiId.UseVisualStyleBackColor = true;
+            this.btnObrisiId.Click += new System.EventHandler(this.btnObrisiId_Click);
+            // 
+            // btnCifra9
+            // 
+            this.btnCifra9.Location = new System.Drawing.Point(116, 129);
+            this.btnCifra9.Name = "btnCifra9";
+            this.btnCifra9.Size = new System.Drawing.Size(44, 50);
+            this.btnCifra9.TabIndex = 8;
+            this.btnCifra9.Text = "9";
+            this.btnCifra9.UseVisualStyleBackColor = true;
+            // 
+            // btnCifra8
+            // 
+            this.btnCifra8.Location = new System.Drawing.Point(66, 129);
+            this.btnCifra8.Name = "btnCifra8";
+            this.btnCifra8.Size = new System.Drawing.Size(44, 50);
+            this.btnCifra8.TabIndex = 7;
+            this.btnCifra8.Text = "8";
+            this.btnCifra8.UseVisualStyleBackColor = true;
+            // 
+            // btnCifra7
+            // 
+            this.btnCifra7.Location = new System.Drawing.Point(16, 129);
+            this.btnCifra7.Name = "btnCifra7";
+            this.btnCifra7.Size = new System.Drawing.Size(44, 50);
+            this.btnCifra7.TabIndex = 6;
+            this.btnCifra7.Text = "7";
+            this.btnCifra7.UseVisualStyleBackColor = true;
+            // 
+            // btnCifra6
+            // 
+            this.btnCifra6.Location = new System.Drawing.Point(116, 73);
+            this.btnCifra6.Name = "btnCifra6";
+            this.btnCifra6.Size = new System.Drawing.Size(44, 50);
+            this.btnCifra6.TabIndex = 5;
+            this.btnCifra6.Text = "6";
+            this.btnCifra6.UseVisualStyleBackColor = true;
+            // 
+            // btnCifra5
+            // 
+            this.btnCifra5.Location = new System.Drawing.Point(66, 73);
+            this.btnCifra5.Name = "btnCifra5";
+            this.btnCifra5.Size = new System.Drawing.Size(44, 50);
+            this.btnCifra5.TabIndex = 4;
+            this.btnCifra5.Text = "5";
+            this.btnCifra5.UseVisualStyleBackColor = true;
+            // 
+            // btnCifra4
+            // 
+            this.btnCifra4.Location = new System.Drawing.Point(16, 73);
+            this.btnCifra4.Name = "btnCifra4";
+            this.btnCifra4.Size = new System.Drawing.Size(44, 50);
+            this.btnCifra4.TabIndex = 3;
+            this.btnCifra4.Text = "4";
+            this.btnCifra4.UseVisualStyleBackColor = true;
+            // 
+            // btnCifra3
+            // 
+            this.btnCifra3.Location = new System.Drawing.Point(116, 17);
+            this.btnCifra3.Name = "btnCifra3";
+            this.btnCifra3.Size = new System.Drawing.Size(44, 50);
+            this.btnCifra3.TabIndex = 2;
+            this.btnCifra3.Text = "3";
+            this.btnCifra3.UseVisualStyleBackColor = true;
+            // 
+            // btnCifra2
+            // 
+            this.btnCifra2.Location = new System.Drawing.Point(66, 17);
+            this.btnCifra2.Name = "btnCifra2";
+            this.btnCifra2.Size = new System.Drawing.Size(44, 50);
+            this.btnCifra2.TabIndex = 1;
+            this.btnCifra2.Text = "2";
+            this.btnCifra2.UseVisualStyleBackColor = true;
+            this.btnCifra2.Click += new System.EventHandler(this.btnCifra2_Click);
+            // 
+            // btnCifra1
+            // 
+            this.btnCifra1.Cursor = System.Windows.Forms.Cursors.UpArrow;
+            this.btnCifra1.ForeColor = System.Drawing.Color.Black;
+            this.btnCifra1.Location = new System.Drawing.Point(16, 17);
+            this.btnCifra1.Name = "btnCifra1";
+            this.btnCifra1.Size = new System.Drawing.Size(44, 50);
+            this.btnCifra1.TabIndex = 0;
+            this.btnCifra1.Text = "1";
+            this.btnCifra1.UseVisualStyleBackColor = true;
+            this.btnCifra1.Click += new System.EventHandler(this.btnCifra1_Click);
+            // 
+            // pnlKasa
+            // 
+            this.pnlKasa.Controls.Add(this.rtbKasa);
+            this.pnlKasa.Location = new System.Drawing.Point(701, 27);
+            this.pnlKasa.Name = "pnlKasa";
+            this.pnlKasa.Size = new System.Drawing.Size(561, 186);
+            this.pnlKasa.TabIndex = 1;
+            // 
+            // rtbKasa
+            // 
+            this.rtbKasa.Location = new System.Drawing.Point(19, 28);
+            this.rtbKasa.Name = "rtbKasa";
+            this.rtbKasa.Size = new System.Drawing.Size(522, 140);
+            this.rtbKasa.TabIndex = 0;
+            this.rtbKasa.Text = "Kasa, broj transakcija";
+            // 
+            // pnlAdmin
+            // 
+            this.pnlAdmin.Controls.Add(this.txtLozinka);
+            this.pnlAdmin.Controls.Add(this.txtAdminKolicina);
+            this.pnlAdmin.Controls.Add(this.btnDodajProizvod);
+            this.pnlAdmin.Controls.Add(this.txtAdminIdProizvoda);
+            this.pnlAdmin.Controls.Add(this.btnNapuniAutomat);
+            this.pnlAdmin.Controls.Add(this.btnIzvadiNovac);
+            this.pnlAdmin.Location = new System.Drawing.Point(701, 245);
+            this.pnlAdmin.Name = "pnlAdmin";
+            this.pnlAdmin.Size = new System.Drawing.Size(560, 293);
+            this.pnlAdmin.TabIndex = 2;
+            // 
+            // txtLozinka
+            // 
+            this.txtLozinka.Location = new System.Drawing.Point(296, 40);
+            this.txtLozinka.Name = "txtLozinka";
+            this.txtLozinka.Size = new System.Drawing.Size(245, 20);
+            this.txtLozinka.TabIndex = 6;
+            this.txtLozinka.Text = "password";
+            // 
+            // txtAdminKolicina
+            // 
+            this.txtAdminKolicina.Location = new System.Drawing.Point(18, 148);
+            this.txtAdminKolicina.Name = "txtAdminKolicina";
+            this.txtAdminKolicina.Size = new System.Drawing.Size(69, 20);
+            this.txtAdminKolicina.TabIndex = 5;
+            this.txtAdminKolicina.Text = "kolicina";
+            // 
+            // btnDodajProizvod
+            // 
+            this.btnDodajProizvod.Location = new System.Drawing.Point(120, 111);
+            this.btnDodajProizvod.Name = "btnDodajProizvod";
+            this.btnDodajProizvod.Size = new System.Drawing.Size(79, 57);
+            this.btnDodajProizvod.TabIndex = 4;
+            this.btnDodajProizvod.Text = "Dodaj proizvod";
+            this.btnDodajProizvod.UseVisualStyleBackColor = true;
+            // 
+            // txtAdminIdProizvoda
+            // 
+            this.txtAdminIdProizvoda.Location = new System.Drawing.Point(18, 111);
+            this.txtAdminIdProizvoda.Name = "txtAdminIdProizvoda";
+            this.txtAdminIdProizvoda.Size = new System.Drawing.Size(69, 20);
+            this.txtAdminIdProizvoda.TabIndex = 3;
+            this.txtAdminIdProizvoda.Text = "Id proizvoda";
+            this.txtAdminIdProizvoda.TextChanged += new System.EventHandler(this.txtAdminIdProizvoda_TextChanged);
+            // 
+            // btnNapuniAutomat
+            // 
+            this.btnNapuniAutomat.Location = new System.Drawing.Point(118, 20);
+            this.btnNapuniAutomat.Name = "btnNapuniAutomat";
+            this.btnNapuniAutomat.Size = new System.Drawing.Size(82, 56);
+            this.btnNapuniAutomat.TabIndex = 1;
+            this.btnNapuniAutomat.Text = "Napuni automat";
+            this.btnNapuniAutomat.UseVisualStyleBackColor = true;
+            // 
+            // btnIzvadiNovac
+            // 
+            this.btnIzvadiNovac.Location = new System.Drawing.Point(18, 18);
+            this.btnIzvadiNovac.Name = "btnIzvadiNovac";
+            this.btnIzvadiNovac.Size = new System.Drawing.Size(76, 59);
+            this.btnIzvadiNovac.TabIndex = 0;
+            this.btnIzvadiNovac.Text = "Izvadi novac";
+            this.btnIzvadiNovac.UseVisualStyleBackColor = true;
+            // 
+            // picAutomat
+            // 
+            this.picAutomat.BackgroundImage = global::ProjekatAutomat_VM.Properties.Resources.unnamed;
+            this.picAutomat.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.picAutomat.Location = new System.Drawing.Point(312, 20);
+            this.picAutomat.Name = "picAutomat";
+            this.picAutomat.Size = new System.Drawing.Size(360, 540);
+            this.picAutomat.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.picAutomat.TabIndex = 3;
+            this.picAutomat.TabStop = false;
+            // 
+            // txtProizvod11
+            // 
+            this.txtProizvod11.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(20)))), ((int)(((byte)(30)))));
+            this.txtProizvod11.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtProizvod11.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtProizvod11.ForeColor = System.Drawing.Color.White;
+            this.txtProizvod11.Location = new System.Drawing.Point(366, 131);
+            this.txtProizvod11.Multiline = true;
+            this.txtProizvod11.Name = "txtProizvod11";
+            this.txtProizvod11.ReadOnly = true;
+            this.txtProizvod11.Size = new System.Drawing.Size(60, 28);
+            this.txtProizvod11.TabIndex = 4;
+            this.txtProizvod11.TabStop = false;
+            this.txtProizvod11.Text = "ID 11 | 5/5\r\n120 din";
+            this.txtProizvod11.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            // 
+            // txtProizvod12
+            // 
+            this.txtProizvod12.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(20)))), ((int)(((byte)(30)))));
+            this.txtProizvod12.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtProizvod12.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtProizvod12.ForeColor = System.Drawing.Color.White;
+            this.txtProizvod12.Location = new System.Drawing.Point(431, 131);
+            this.txtProizvod12.Multiline = true;
+            this.txtProizvod12.Name = "txtProizvod12";
+            this.txtProizvod12.ReadOnly = true;
+            this.txtProizvod12.Size = new System.Drawing.Size(60, 28);
+            this.txtProizvod12.TabIndex = 5;
+            this.txtProizvod12.TabStop = false;
+            this.txtProizvod12.Text = "ID 12 | 5/5\r\n120 din";
+            this.txtProizvod12.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            // 
+            // txtProizvod13
+            // 
+            this.txtProizvod13.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(20)))), ((int)(((byte)(30)))));
+            this.txtProizvod13.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtProizvod13.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtProizvod13.ForeColor = System.Drawing.Color.White;
+            this.txtProizvod13.Location = new System.Drawing.Point(496, 131);
+            this.txtProizvod13.Multiline = true;
+            this.txtProizvod13.Name = "txtProizvod13";
+            this.txtProizvod13.ReadOnly = true;
+            this.txtProizvod13.Size = new System.Drawing.Size(60, 28);
+            this.txtProizvod13.TabIndex = 6;
+            this.txtProizvod13.TabStop = false;
+            this.txtProizvod13.Text = "ID 13 | 5/5\r\n120 din";
+            this.txtProizvod13.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            // 
+            // txtProizvod14
+            // 
+            this.txtProizvod14.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(20)))), ((int)(((byte)(30)))));
+            this.txtProizvod14.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtProizvod14.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtProizvod14.ForeColor = System.Drawing.Color.White;
+            this.txtProizvod14.Location = new System.Drawing.Point(561, 131);
+            this.txtProizvod14.Multiline = true;
+            this.txtProizvod14.Name = "txtProizvod14";
+            this.txtProizvod14.ReadOnly = true;
+            this.txtProizvod14.Size = new System.Drawing.Size(60, 28);
+            this.txtProizvod14.TabIndex = 7;
+            this.txtProizvod14.TabStop = false;
+            this.txtProizvod14.Text = "ID 14 | 5/5\r\n120 din";
+            this.txtProizvod14.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            // 
+            // txtProizvod21
+            // 
+            this.txtProizvod21.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(20)))), ((int)(((byte)(30)))));
+            this.txtProizvod21.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtProizvod21.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtProizvod21.ForeColor = System.Drawing.Color.White;
+            this.txtProizvod21.Location = new System.Drawing.Point(366, 203);
+            this.txtProizvod21.Multiline = true;
+            this.txtProizvod21.Name = "txtProizvod21";
+            this.txtProizvod21.ReadOnly = true;
+            this.txtProizvod21.Size = new System.Drawing.Size(60, 28);
+            this.txtProizvod21.TabIndex = 8;
+            this.txtProizvod21.TabStop = false;
+            this.txtProizvod21.Text = "ID 21 | 5/5\r\n120 din";
+            this.txtProizvod21.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            // 
+            // txtProizvod22
+            // 
+            this.txtProizvod22.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(20)))), ((int)(((byte)(30)))));
+            this.txtProizvod22.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtProizvod22.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtProizvod22.ForeColor = System.Drawing.Color.White;
+            this.txtProizvod22.Location = new System.Drawing.Point(431, 203);
+            this.txtProizvod22.Multiline = true;
+            this.txtProizvod22.Name = "txtProizvod22";
+            this.txtProizvod22.ReadOnly = true;
+            this.txtProizvod22.Size = new System.Drawing.Size(60, 28);
+            this.txtProizvod22.TabIndex = 9;
+            this.txtProizvod22.TabStop = false;
+            this.txtProizvod22.Text = "ID 22 | 5/5\r\n120 din";
+            this.txtProizvod22.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            // 
+            // txtProizvod23
+            // 
+            this.txtProizvod23.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(20)))), ((int)(((byte)(30)))));
+            this.txtProizvod23.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtProizvod23.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtProizvod23.ForeColor = System.Drawing.Color.White;
+            this.txtProizvod23.Location = new System.Drawing.Point(496, 203);
+            this.txtProizvod23.Multiline = true;
+            this.txtProizvod23.Name = "txtProizvod23";
+            this.txtProizvod23.ReadOnly = true;
+            this.txtProizvod23.Size = new System.Drawing.Size(60, 28);
+            this.txtProizvod23.TabIndex = 10;
+            this.txtProizvod23.TabStop = false;
+            this.txtProizvod23.Text = "ID 23 | 5/5\r\n120 din";
+            this.txtProizvod23.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            // 
+            // txtProizvod24
+            // 
+            this.txtProizvod24.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(20)))), ((int)(((byte)(30)))));
+            this.txtProizvod24.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtProizvod24.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtProizvod24.ForeColor = System.Drawing.Color.White;
+            this.txtProizvod24.Location = new System.Drawing.Point(561, 203);
+            this.txtProizvod24.Multiline = true;
+            this.txtProizvod24.Name = "txtProizvod24";
+            this.txtProizvod24.ReadOnly = true;
+            this.txtProizvod24.Size = new System.Drawing.Size(60, 28);
+            this.txtProizvod24.TabIndex = 11;
+            this.txtProizvod24.TabStop = false;
+            this.txtProizvod24.Text = "ID 24 | 5/5\r\n120 din";
+            this.txtProizvod24.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            // 
+            // txtProizvod44
+            // 
+            this.txtProizvod44.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(20)))), ((int)(((byte)(30)))));
+            this.txtProizvod44.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtProizvod44.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtProizvod44.ForeColor = System.Drawing.Color.White;
+            this.txtProizvod44.Location = new System.Drawing.Point(561, 411);
+            this.txtProizvod44.Multiline = true;
+            this.txtProizvod44.Name = "txtProizvod44";
+            this.txtProizvod44.ReadOnly = true;
+            this.txtProizvod44.Size = new System.Drawing.Size(60, 28);
+            this.txtProizvod44.TabIndex = 19;
+            this.txtProizvod44.TabStop = false;
+            this.txtProizvod44.Text = "ID 44 | 5/5\r\n120 din";
+            this.txtProizvod44.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            // 
+            // txtProizvod43
+            // 
+            this.txtProizvod43.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(20)))), ((int)(((byte)(30)))));
+            this.txtProizvod43.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtProizvod43.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtProizvod43.ForeColor = System.Drawing.Color.White;
+            this.txtProizvod43.Location = new System.Drawing.Point(496, 411);
+            this.txtProizvod43.Multiline = true;
+            this.txtProizvod43.Name = "txtProizvod43";
+            this.txtProizvod43.ReadOnly = true;
+            this.txtProizvod43.Size = new System.Drawing.Size(60, 28);
+            this.txtProizvod43.TabIndex = 18;
+            this.txtProizvod43.TabStop = false;
+            this.txtProizvod43.Text = "ID 43 | 5/5\r\n120 din";
+            this.txtProizvod43.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            // 
+            // txtProizvod42
+            // 
+            this.txtProizvod42.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(20)))), ((int)(((byte)(30)))));
+            this.txtProizvod42.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtProizvod42.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtProizvod42.ForeColor = System.Drawing.Color.White;
+            this.txtProizvod42.Location = new System.Drawing.Point(431, 411);
+            this.txtProizvod42.Multiline = true;
+            this.txtProizvod42.Name = "txtProizvod42";
+            this.txtProizvod42.ReadOnly = true;
+            this.txtProizvod42.Size = new System.Drawing.Size(60, 28);
+            this.txtProizvod42.TabIndex = 17;
+            this.txtProizvod42.TabStop = false;
+            this.txtProizvod42.Text = "ID 42 | 5/5\r\n120 din";
+            this.txtProizvod42.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            // 
+            // txtProizvod41
+            // 
+            this.txtProizvod41.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(20)))), ((int)(((byte)(30)))));
+            this.txtProizvod41.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtProizvod41.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtProizvod41.ForeColor = System.Drawing.Color.White;
+            this.txtProizvod41.Location = new System.Drawing.Point(366, 411);
+            this.txtProizvod41.Multiline = true;
+            this.txtProizvod41.Name = "txtProizvod41";
+            this.txtProizvod41.ReadOnly = true;
+            this.txtProizvod41.Size = new System.Drawing.Size(60, 28);
+            this.txtProizvod41.TabIndex = 16;
+            this.txtProizvod41.TabStop = false;
+            this.txtProizvod41.Text = "ID 41 | 5/5\r\n120 din";
+            this.txtProizvod41.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            // 
+            // txtProizvod34
+            // 
+            this.txtProizvod34.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(20)))), ((int)(((byte)(30)))));
+            this.txtProizvod34.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtProizvod34.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtProizvod34.ForeColor = System.Drawing.Color.White;
+            this.txtProizvod34.Location = new System.Drawing.Point(561, 305);
+            this.txtProizvod34.Multiline = true;
+            this.txtProizvod34.Name = "txtProizvod34";
+            this.txtProizvod34.ReadOnly = true;
+            this.txtProizvod34.Size = new System.Drawing.Size(60, 28);
+            this.txtProizvod34.TabIndex = 15;
+            this.txtProizvod34.TabStop = false;
+            this.txtProizvod34.Text = "ID 34 | 5/5\r\n120 din";
+            this.txtProizvod34.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            // 
+            // txtProizvod33
+            // 
+            this.txtProizvod33.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(20)))), ((int)(((byte)(30)))));
+            this.txtProizvod33.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtProizvod33.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtProizvod33.ForeColor = System.Drawing.Color.White;
+            this.txtProizvod33.Location = new System.Drawing.Point(496, 305);
+            this.txtProizvod33.Multiline = true;
+            this.txtProizvod33.Name = "txtProizvod33";
+            this.txtProizvod33.ReadOnly = true;
+            this.txtProizvod33.Size = new System.Drawing.Size(60, 28);
+            this.txtProizvod33.TabIndex = 14;
+            this.txtProizvod33.TabStop = false;
+            this.txtProizvod33.Text = "ID 33 | 5/5\r\n120 din";
+            this.txtProizvod33.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            // 
+            // txtProizvod32
+            // 
+            this.txtProizvod32.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(20)))), ((int)(((byte)(30)))));
+            this.txtProizvod32.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtProizvod32.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtProizvod32.ForeColor = System.Drawing.Color.White;
+            this.txtProizvod32.Location = new System.Drawing.Point(431, 305);
+            this.txtProizvod32.Multiline = true;
+            this.txtProizvod32.Name = "txtProizvod32";
+            this.txtProizvod32.ReadOnly = true;
+            this.txtProizvod32.Size = new System.Drawing.Size(60, 28);
+            this.txtProizvod32.TabIndex = 13;
+            this.txtProizvod32.TabStop = false;
+            this.txtProizvod32.Text = "ID 32 | 5/5\r\n120 din";
+            this.txtProizvod32.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            // 
+            // txtProizvod31
+            // 
+            this.txtProizvod31.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(20)))), ((int)(((byte)(30)))));
+            this.txtProizvod31.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtProizvod31.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtProizvod31.ForeColor = System.Drawing.Color.White;
+            this.txtProizvod31.Location = new System.Drawing.Point(366, 305);
+            this.txtProizvod31.Multiline = true;
+            this.txtProizvod31.Name = "txtProizvod31";
+            this.txtProizvod31.ReadOnly = true;
+            this.txtProizvod31.Size = new System.Drawing.Size(60, 28);
+            this.txtProizvod31.TabIndex = 12;
+            this.txtProizvod31.TabStop = false;
+            this.txtProizvod31.Text = "ID 31 | 5/5\r\n120 din";
+            this.txtProizvod31.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            // 
+            // txtIzlaz
+            // 
+            this.txtIzlaz.Location = new System.Drawing.Point(391, 477);
+            this.txtIzlaz.Name = "txtIzlaz";
+            this.txtIzlaz.Size = new System.Drawing.Size(200, 20);
+            this.txtIzlaz.TabIndex = 28;
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1276, 624);
-            this.Controls.Add(this.textBox25);
-            this.Controls.Add(this.textBox9);
-            this.Controls.Add(this.textBox10);
-            this.Controls.Add(this.textBox11);
-            this.Controls.Add(this.textBox12);
-            this.Controls.Add(this.textBox13);
-            this.Controls.Add(this.textBox14);
-            this.Controls.Add(this.textBox15);
-            this.Controls.Add(this.textBox16);
-            this.Controls.Add(this.textBox8);
-            this.Controls.Add(this.textBox7);
-            this.Controls.Add(this.textBox6);
-            this.Controls.Add(this.textBox5);
-            this.Controls.Add(this.textBox4);
-            this.Controls.Add(this.textBox3);
-            this.Controls.Add(this.textBox2);
-            this.Controls.Add(this.textBox1);
-            this.Controls.Add(this.pictureBox1);
-            this.Controls.Add(this.panel3);
-            this.Controls.Add(this.panel2);
-            this.Controls.Add(this.panel1);
+            this.Controls.Add(this.txtIzlaz);
+            this.Controls.Add(this.txtProizvod44);
+            this.Controls.Add(this.txtProizvod43);
+            this.Controls.Add(this.txtProizvod42);
+            this.Controls.Add(this.txtProizvod41);
+            this.Controls.Add(this.txtProizvod34);
+            this.Controls.Add(this.txtProizvod33);
+            this.Controls.Add(this.txtProizvod32);
+            this.Controls.Add(this.txtProizvod31);
+            this.Controls.Add(this.txtProizvod24);
+            this.Controls.Add(this.txtProizvod23);
+            this.Controls.Add(this.txtProizvod22);
+            this.Controls.Add(this.txtProizvod21);
+            this.Controls.Add(this.txtProizvod14);
+            this.Controls.Add(this.txtProizvod13);
+            this.Controls.Add(this.txtProizvod12);
+            this.Controls.Add(this.txtProizvod11);
+            this.Controls.Add(this.picAutomat);
+            this.Controls.Add(this.pnlAdmin);
+            this.Controls.Add(this.pnlKasa);
+            this.Controls.Add(this.pnlKupac);
             this.Name = "Form1";
             this.Text = "Form1";
-            this.panel1.ResumeLayout(false);
-            this.panel1.PerformLayout();
-            this.panel2.ResumeLayout(false);
-            this.panel3.ResumeLayout(false);
-            this.panel3.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            this.pnlKupac.ResumeLayout(false);
+            this.pnlKupac.PerformLayout();
+            this.pnlKasa.ResumeLayout(false);
+            this.pnlAdmin.ResumeLayout(false);
+            this.pnlAdmin.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picAutomat)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -594,58 +737,58 @@
         #endregion
 
         private System.ComponentModel.BackgroundWorker backgroundWorker1;
-        private System.Windows.Forms.Panel panel1;
-        private System.Windows.Forms.Panel panel2;
-        private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.Button ok_id;
-        private System.Windows.Forms.Button button11;
-        private System.Windows.Forms.Button clear_id;
-        private System.Windows.Forms.Button button9;
-        private System.Windows.Forms.Button button8;
-        private System.Windows.Forms.Button button7;
-        private System.Windows.Forms.Button button6;
-        private System.Windows.Forms.Button button5;
-        private System.Windows.Forms.Button button4;
-        private System.Windows.Forms.Button button3;
-        private System.Windows.Forms.Button button2;
-        private System.Windows.Forms.Button button1;
-        private System.Windows.Forms.Panel panel3;
-        private System.Windows.Forms.PictureBox pictureBox1;
-        private System.Windows.Forms.RichTextBox id_box;
-        private System.Windows.Forms.Button button13;
-        private System.Windows.Forms.Button button19;
-        private System.Windows.Forms.RichTextBox richTextBox3;
-        private System.Windows.Forms.RichTextBox richTextBox2;
-        private System.Windows.Forms.Button button18;
-        private System.Windows.Forms.Button button17;
-        private System.Windows.Forms.Button button16;
-        private System.Windows.Forms.Button button15;
-        private System.Windows.Forms.Button button14;
-        private System.Windows.Forms.RichTextBox richTextBox4;
-        private System.Windows.Forms.Button button21;
-        private System.Windows.Forms.Button button20;
-        private System.Windows.Forms.TextBox textBox1;
-        private System.Windows.Forms.TextBox textBox2;
-        private System.Windows.Forms.TextBox textBox3;
-        private System.Windows.Forms.TextBox textBox4;
-        private System.Windows.Forms.TextBox textBox5;
-        private System.Windows.Forms.TextBox textBox6;
-        private System.Windows.Forms.TextBox textBox7;
-        private System.Windows.Forms.TextBox textBox8;
-        private System.Windows.Forms.TextBox textBox9;
-        private System.Windows.Forms.TextBox textBox10;
-        private System.Windows.Forms.TextBox textBox11;
-        private System.Windows.Forms.TextBox textBox12;
-        private System.Windows.Forms.TextBox textBox13;
-        private System.Windows.Forms.TextBox textBox14;
-        private System.Windows.Forms.TextBox textBox15;
-        private System.Windows.Forms.TextBox textBox16;
-        private System.Windows.Forms.TextBox textBox25;
-        private System.Windows.Forms.TextBox textBox27;
-        private System.Windows.Forms.Button button23;
-        private System.Windows.Forms.TextBox textBox26;
-        private System.Windows.Forms.TextBox textBox17;
+        private System.Windows.Forms.Panel pnlKupac;
+        private System.Windows.Forms.Panel pnlKasa;
+        private System.Windows.Forms.Label lblUbaciNovac;
+        private System.Windows.Forms.Label lblUnesiId;
+        private System.Windows.Forms.Button btnOkId;
+        private System.Windows.Forms.Button btnCifra0;
+        private System.Windows.Forms.Button btnObrisiId;
+        private System.Windows.Forms.Button btnCifra9;
+        private System.Windows.Forms.Button btnCifra8;
+        private System.Windows.Forms.Button btnCifra7;
+        private System.Windows.Forms.Button btnCifra6;
+        private System.Windows.Forms.Button btnCifra5;
+        private System.Windows.Forms.Button btnCifra4;
+        private System.Windows.Forms.Button btnCifra3;
+        private System.Windows.Forms.Button btnCifra2;
+        private System.Windows.Forms.Button btnCifra1;
+        private System.Windows.Forms.Panel pnlAdmin;
+        private System.Windows.Forms.PictureBox picAutomat;
+        private System.Windows.Forms.RichTextBox rtbIdProizvoda;
+        private System.Windows.Forms.Button btnNovac10;
+        private System.Windows.Forms.Button btnKusur;
+        private System.Windows.Forms.RichTextBox rtbKusur;
+        private System.Windows.Forms.RichTextBox rtbUbacenNovac;
+        private System.Windows.Forms.Button btnNovac500;
+        private System.Windows.Forms.Button btnNovac200;
+        private System.Windows.Forms.Button btnNovac100;
+        private System.Windows.Forms.Button btnNovac50;
+        private System.Windows.Forms.Button btnNovac20;
+        private System.Windows.Forms.RichTextBox rtbKasa;
+        private System.Windows.Forms.Button btnNapuniAutomat;
+        private System.Windows.Forms.Button btnIzvadiNovac;
+        private System.Windows.Forms.TextBox txtProizvod11;
+        private System.Windows.Forms.TextBox txtProizvod12;
+        private System.Windows.Forms.TextBox txtProizvod13;
+        private System.Windows.Forms.TextBox txtProizvod14;
+        private System.Windows.Forms.TextBox txtProizvod21;
+        private System.Windows.Forms.TextBox txtProizvod22;
+        private System.Windows.Forms.TextBox txtProizvod23;
+        private System.Windows.Forms.TextBox txtProizvod24;
+        private System.Windows.Forms.TextBox txtProizvod44;
+        private System.Windows.Forms.TextBox txtProizvod43;
+        private System.Windows.Forms.TextBox txtProizvod42;
+        private System.Windows.Forms.TextBox txtProizvod41;
+        private System.Windows.Forms.TextBox txtProizvod34;
+        private System.Windows.Forms.TextBox txtProizvod33;
+        private System.Windows.Forms.TextBox txtProizvod32;
+        private System.Windows.Forms.TextBox txtProizvod31;
+        private System.Windows.Forms.TextBox txtIzlaz;
+        private System.Windows.Forms.TextBox txtAdminKolicina;
+        private System.Windows.Forms.Button btnDodajProizvod;
+        private System.Windows.Forms.TextBox txtAdminIdProizvoda;
+        private System.Windows.Forms.TextBox txtLozinka;
     }
 }
 
