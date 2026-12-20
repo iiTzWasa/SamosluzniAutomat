@@ -230,6 +230,14 @@ namespace ProjekatAutomat_VM
             ubacenNovac = 0;
             rtbUbacenNovac.Text = "";
         }
+
+        private void exitadmin_Click(object sender, EventArgs e)
+        {
+            txtLozinka.Text = "";
+            pnlAdmin.Visible = false;
+            pnlKasa.Visible = false;
+        }
+
         private void rtbTransakcije_TextChanged(object sender, EventArgs e)
         {
 
@@ -370,6 +378,9 @@ namespace ProjekatAutomat_VM
             rtbIdProizvoda.Cursor = Cursors.Default;
             rtbIdProizvoda.Font = new Font("Consolas", 18F, FontStyle.Bold);
 
+            //Stilizuj exit
+            StilizujDugme(exitadmin,Color.Red,9F);
+
             // Mala polja preko slike i polja u admin panelu
             foreach (Control c in Controls)
             {
@@ -422,7 +433,6 @@ namespace ProjekatAutomat_VM
                     TextFormatFlags.HorizontalCenter | TextFormatFlags.VerticalCenter | TextFormatFlags.WordBreak);
             };
         }
-
         private void StilizujPolje(TextBox t)
         {
             t.BackColor = BojaPolja;

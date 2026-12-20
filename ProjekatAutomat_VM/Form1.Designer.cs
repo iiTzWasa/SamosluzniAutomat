@@ -85,6 +85,7 @@
             this.confirm_pswd = new System.Windows.Forms.Button();
             this.idproizlab = new System.Windows.Forms.Label();
             this.kolicinaproizlab = new System.Windows.Forms.Label();
+            this.exitadmin = new System.Windows.Forms.Button();
             this.pnlKupac.SuspendLayout();
             this.pnlKasa.SuspendLayout();
             this.pnlAdmin.SuspendLayout();
@@ -393,6 +394,7 @@
             // 
             // pnlAdmin
             // 
+            this.pnlAdmin.Controls.Add(this.exitadmin);
             this.pnlAdmin.Controls.Add(this.kolicinaproizlab);
             this.pnlAdmin.Controls.Add(this.idproizlab);
             this.pnlAdmin.Controls.Add(this.txtAdminKolicina);
@@ -763,6 +765,16 @@
             this.kolicinaproizlab.TabIndex = 7;
             this.kolicinaproizlab.Text = "kolicina proizvoda";
             // 
+            // exitadmin
+            // 
+            this.exitadmin.Location = new System.Drawing.Point(482, 267);
+            this.exitadmin.Name = "exitadmin";
+            this.exitadmin.Size = new System.Drawing.Size(75, 23);
+            this.exitadmin.TabIndex = 8;
+            this.exitadmin.Text = "Izadji";
+            this.exitadmin.UseVisualStyleBackColor = true;
+            this.exitadmin.Click += new System.EventHandler(this.exitadmin_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -863,6 +875,7 @@
         private System.Windows.Forms.RichTextBox rtbTransakcije;
         private System.Windows.Forms.Label kolicinaproizlab;
         private System.Windows.Forms.Label idproizlab;
+        private System.Windows.Forms.Button exitadmin;
     }
 }
 
