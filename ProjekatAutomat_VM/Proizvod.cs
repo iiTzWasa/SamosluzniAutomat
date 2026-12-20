@@ -14,5 +14,9 @@ namespace ProjekatAutomat_VM
             Cena = cena;
             Kolicina = kolicina;
         }
+        public override string ToString()
+        {
+            return $"ID {Id} | {Kolicina}/5\r\n{Cena} din";
+        }
     }
 }

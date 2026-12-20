@@ -32,9 +32,13 @@ namespace ProjekatAutomat_VM
             automat.Proizvodi.Add(new Proizvod("42", 90, 5));
             automat.Proizvodi.Add(new Proizvod("43", 80, 5));
             automat.Proizvodi.Add(new Proizvod("44", 90, 5));
+
+            polja = new TextBox[] { txtProizvod11, txtProizvod12, txtProizvod13, txtProizvod14,txtProizvod21,txtProizvod22,txtProizvod23,txtProizvod24,txtProizvod31,txtProizvod32,txtProizvod33,txtProizvod34,txtProizvod41,txtProizvod42,txtProizvod43,txtProizvod44 };
         }
         //inicijalizujem Automat
         Automat automat = new Automat();
+        //Da ne pisem badzmilion linija koda
+        private TextBox[] polja;
         //Promenljiva za prikazivanje ubacenog novca
         private int ubacenNovac = 0;
         //adminpswd
@@ -54,6 +58,8 @@ namespace ProjekatAutomat_VM
         private void Cifra_Click(object sender, EventArgs e)
         {
             if (rtbIdProizvoda.Text.Length >= 2) return;
+            //ovde ((Button)sender) je cast, sender je ono sto je pokrenulo funkciju a posto je to objekat, ne znamo da li ima.text, castujemo taj sender kao Button
+            //Onda imam pristup svemu sto je to dugme, znaci dupli cast, meni personal note da zapamtim ovaj trik, nije lose
             rtbIdProizvoda.Text += ((Button)sender).Text;
         }
 
@@ -61,363 +67,87 @@ namespace ProjekatAutomat_VM
         {
             rtbIdProizvoda.Text = "";
         }
-
+        private async Task Kupi(string id)
+        {
+            if (automat.Proizvodi[automat.NadjiProizvod(id)].Cena <= ubacenNovac)
+            {
+                if (automat.Proizvodi[automat.NadjiProizvod(id)].Kolicina > 0)
+                {
+                    automat.Proizvodi[automat.NadjiProizvod(id)].Kolicina--;
+                    ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod(id)].Cena;
+                    rtbUbacenNovac.Text = ubacenNovac.ToString();
+                    polja[automat.NadjiProizvod(id)].Text = automat.Proizvodi[automat.NadjiProizvod(id)].ToString();
+                    rtbIdProizvoda.Text = "";
+                    txtIzlaz.Text = "Izbacujem...";
+                    await Task.Delay(2000);
+                    txtIzlaz.Text = "Uzmite proizvod!";
+                }
+                else
+                {
+                    MessageBox.Show("Proizvod je trenutno nedostupan!");
+                    rtbIdProizvoda.Text = "";
+                }
+            }
+            else
+            {
+                MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
+                rtbIdProizvoda.Text = "";
+            }
+        }
         private void btnOkId_Click(object sender, EventArgs e)
 
             //Ovo moze dosta da se skrati, u jednu metodu, al me mrzi bas
+            //Skratio metoda Kupi()
         {
             switch(rtbIdProizvoda.Text)
             {
                 case "11":
-                    if(automat.Proizvodi[automat.NadjiProizvod("11")].Cena <= ubacenNovac)
-                    {
-                        if (automat.Proizvodi[automat.NadjiProizvod("11")].Kolicina > 0)
-                        {
-                            automat.Proizvodi[automat.NadjiProizvod("11")].Kolicina--;
-                            ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("11")].Cena;
-                            rtbUbacenNovac.Text = ubacenNovac.ToString();
-                            rtbIdProizvoda.Text = "";
-                        }
-                        else
-                        {
-                            MessageBox.Show("Proizvod je trenutno nedostupan!");
-                            rtbIdProizvoda.Text = "";
-                        }
-                    }
-                    else
-                    {
-                        MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
-                        rtbIdProizvoda.Text = "";
-                    }
+                    Kupi("11");
                     break;
                 case "12":
-                    if(automat.Proizvodi[automat.NadjiProizvod("12")].Cena <= ubacenNovac)
-                    {
-                        if (automat.Proizvodi[automat.NadjiProizvod("12")].Kolicina > 0)
-                        {
-                            automat.Proizvodi[automat.NadjiProizvod("12")].Kolicina--;
-                            ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("12")].Cena;
-                            rtbUbacenNovac.Text = ubacenNovac.ToString();
-                            rtbIdProizvoda.Text = "";
-                        }
-                        else
-                        {
-                            MessageBox.Show("Proizvod je trenutno nedostupan!");
-                            rtbIdProizvoda.Text = "";
-                        }
-                    }
-                    else
-                    {
-                        MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
-                        rtbIdProizvoda.Text = "";
-                    }
+                    Kupi("12");
                     break;
                 case "13":
-                    if(automat.Proizvodi[automat.NadjiProizvod("13")].Cena <= ubacenNovac)
-                    {
-                        if (automat.Proizvodi[automat.NadjiProizvod("13")].Kolicina > 0)
-                        {
-                            automat.Proizvodi[automat.NadjiProizvod("13")].Kolicina--;
-                            ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("13")].Cena;
-                            rtbUbacenNovac.Text = ubacenNovac.ToString();
-                            rtbIdProizvoda.Text = "";
-                        }
-                        else
-                        {
-                            MessageBox.Show("Proizvod je trenutno nedostupan!");
-                            rtbIdProizvoda.Text = "";
-                        }
-                    }
-                    else
-                    {
-                        MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
-                        rtbIdProizvoda.Text = "";
-                    }
+                    Kupi("13");
                     break;
                 case "14":
-                    if(automat.Proizvodi[automat.NadjiProizvod("14")].Cena <= ubacenNovac)
-                    {
-                        if (automat.Proizvodi[automat.NadjiProizvod("14")].Kolicina > 0)
-                        {
-                            automat.Proizvodi[automat.NadjiProizvod("14")].Kolicina--;
-                            ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("14")].Cena;
-                            rtbUbacenNovac.Text = ubacenNovac.ToString();
-                            rtbIdProizvoda.Text = "";
-                        }
-                        else
-                        {
-                            MessageBox.Show("Proizvod je trenutno nedostupan!");
-                            rtbIdProizvoda.Text = "";
-                        }
-                    }
-                    else
-                    {
-                        MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
-                        rtbIdProizvoda.Text = "";
-                    }
+                    Kupi("14");
                     break;
                 case "21":
-                    if(automat.Proizvodi[automat.NadjiProizvod("21")].Cena <= ubacenNovac)
-                    {
-                        if (automat.Proizvodi[automat.NadjiProizvod("21")].Kolicina > 0)
-                        {
-                            automat.Proizvodi[automat.NadjiProizvod("21")].Kolicina--;
-                            ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("21")].Cena;
-                            rtbUbacenNovac.Text = ubacenNovac.ToString();
-                            rtbIdProizvoda.Text = "";
-                        }
-                        else
-                        {
-                            MessageBox.Show("Proizvod je trenutno nedostupan!");
-                            rtbIdProizvoda.Text = "";   
-                        }
-                    }
-                    else
-                    {
-                        MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
-                        rtbIdProizvoda.Text = "";
-                    }
+                    Kupi("21");
                     break;
                 case "22":
-                    if(automat.Proizvodi[automat.NadjiProizvod("22")].Cena <= ubacenNovac)
-                    {
-                        if (automat.Proizvodi[automat.NadjiProizvod("22")].Kolicina > 0)
-                        {
-                            automat.Proizvodi[automat.NadjiProizvod("22")].Kolicina--;
-                            ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("22")].Cena;
-                            rtbUbacenNovac.Text = ubacenNovac.ToString();
-                            rtbIdProizvoda.Text = "";
-                        }
-                        else
-                        {
-                            MessageBox.Show("Proizvod je trenutno nedostupan!");
-                            rtbIdProizvoda.Text = "";
-                        }
-                    }
-                    else
-                    {
-                        MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
-                        rtbIdProizvoda.Text = "";
-                    }
+                    Kupi("22");
                     break;
                 case "23":
-                    if(automat.Proizvodi[automat.NadjiProizvod("23")].Cena <= ubacenNovac)
-                    {
-                        if (automat.Proizvodi[automat.NadjiProizvod("23")].Kolicina > 0)
-                        {
-                            automat.Proizvodi[automat.NadjiProizvod("23")].Kolicina--;
-                            ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("23")].Cena;
-                            rtbUbacenNovac.Text = ubacenNovac.ToString();
-                            rtbIdProizvoda.Text = "";
-                        }
-                        else
-                        {
-                            MessageBox.Show("Proizvod je trenutno nedostupan!");
-                            rtbIdProizvoda.Text = "";
-                        }
-                    }
-                    else
-                    {
-                        MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
-                        rtbIdProizvoda.Text = "";
-                    }
+                    Kupi("23");
                     break;
                 case "24":
-                    if(automat.Proizvodi[automat.NadjiProizvod("24")].Cena <= ubacenNovac)
-                    {
-                        if (automat.Proizvodi[automat.NadjiProizvod("24")].Kolicina > 0)
-                        {
-                            automat.Proizvodi[automat.NadjiProizvod("24")].Kolicina--;
-                            ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("24")].Cena;
-                            rtbUbacenNovac.Text = ubacenNovac.ToString();
-                            rtbIdProizvoda.Text = "";
-                        }
-                        else
-                        {
-                            MessageBox.Show("Proizvod je trenutno nedostupan!");
-                            rtbIdProizvoda.Text = "";
-                        }
-                    }
-                    else
-                    {
-                        MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
-                        rtbIdProizvoda.Text = "";
-                    }
+                    Kupi("24");
                     break;
                 case "31":
-                    if(automat.Proizvodi[automat.NadjiProizvod("31")].Cena <= ubacenNovac)
-                    {
-                        if (automat.Proizvodi[automat.NadjiProizvod("31")].Kolicina > 0)
-                        {
-                            automat.Proizvodi[automat.NadjiProizvod("31")].Kolicina--;
-                            ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("31")].Cena;
-                            rtbUbacenNovac.Text = ubacenNovac.ToString();
-                            rtbIdProizvoda.Text = "";
-                        }
-                        else
-                        {
-                            MessageBox.Show("Proizvod je trenutno nedostupan!");
-                            rtbIdProizvoda.Text = "";
-                        }
-                    }
-                    else
-                    {
-                        MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
-                        rtbIdProizvoda.Text = "";
-                    }
+                    Kupi("31");
                     break;
                 case "32":
-                    if(automat.Proizvodi[automat.NadjiProizvod("32")].Cena <= ubacenNovac)
-                    {
-                        if (automat.Proizvodi[automat.NadjiProizvod("32")].Kolicina > 0)
-                        {
-                            automat.Proizvodi[automat.NadjiProizvod("32")].Kolicina--;
-                            ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("32")].Cena;
-                            rtbUbacenNovac.Text = ubacenNovac.ToString();
-                            rtbIdProizvoda.Text = "";
-                        }
-                        else
-                        {
-                            MessageBox.Show("Proizvod je trenutno nedostupan!");
-                            rtbIdProizvoda.Text = "";
-                        }
-                    }
-                    else
-                    {
-                        MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
-                        rtbIdProizvoda.Text = "";
-                    }
+                    Kupi("32");
                     break;
                 case "33":
-                    if(automat.Proizvodi[automat.NadjiProizvod("33")].Cena <= ubacenNovac)
-                    {
-                        if (automat.Proizvodi[automat.NadjiProizvod("33")].Kolicina > 0)
-                        {
-                            automat.Proizvodi[automat.NadjiProizvod("33")].Kolicina--;
-                            ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("33")].Cena;
-                            rtbUbacenNovac.Text = ubacenNovac.ToString();
-                            rtbIdProizvoda.Text = "";
-                        }
-                        else
-                        {
-                            MessageBox.Show("Proizvod je trenutno nedostupan!"); rtbIdProizvoda.Text = "";
-                        }
-                    }
-                    else
-                    {
-                        MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
-                        rtbIdProizvoda.Text = "";
-                    }
+                    Kupi("33");
                     break;
                 case "34":
-                    if(automat.Proizvodi[automat.NadjiProizvod("34")].Cena <= ubacenNovac)
-                    {
-                        if (automat.Proizvodi[automat.NadjiProizvod("34")].Kolicina > 0)
-                        {
-                            automat.Proizvodi[automat.NadjiProizvod("34")].Kolicina--;
-                            ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("34")].Cena;
-                            rtbUbacenNovac.Text = ubacenNovac.ToString();
-                            rtbIdProizvoda.Text = "";
-                        }
-                        else
-                        {
-                            MessageBox.Show("Proizvod je trenutno nedostupan!");
-                            rtbIdProizvoda.Text = "";
-                        }
-                    }
-                    else
-                    {
-                        MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
-                        rtbIdProizvoda.Text = "";
-                    }
+                    Kupi("34");
                     break;
                 case "41":
-                    if(automat.Proizvodi[automat.NadjiProizvod("41")].Cena <= ubacenNovac)
-                    {
-                        if (automat.Proizvodi[automat.NadjiProizvod("41")].Kolicina > 0)
-                        {
-                            automat.Proizvodi[automat.NadjiProizvod("41")].Kolicina--;
-                            ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("41")].Cena;
-                            rtbUbacenNovac.Text = ubacenNovac.ToString();
-                            rtbIdProizvoda.Text = "";
-                        }
-                        else
-                        {
-                            MessageBox.Show("Proizvod je trenutno nedostupan!");
-                            rtbIdProizvoda.Text = "";
-                        }
-                    }
-                    else
-                    {
-                        MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
-                        rtbIdProizvoda.Text = "";
-                    }
+                    Kupi("41");
                     break;
                 case "42":
-                    if(automat.Proizvodi[automat.NadjiProizvod("42")].Cena <= ubacenNovac)
-                    {
-                        if (automat.Proizvodi[automat.NadjiProizvod("42")].Kolicina > 0)
-                        {
-                            automat.Proizvodi[automat.NadjiProizvod("42")].Kolicina--;
-                            ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("42")].Cena;
-                            rtbUbacenNovac.Text = ubacenNovac.ToString();
-                            rtbIdProizvoda.Text = "";
-                        }
-                        else
-                        {
-                            MessageBox.Show("Proizvod je trenutno nedostupan!");
-                            rtbIdProizvoda.Text = "";
-                        }
-                    }
-                    else
-                    {
-                        MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
-                        rtbIdProizvoda.Text = "";
-                    }
+                    Kupi("42");
                     break;
                 case "43":
-                    if(automat.Proizvodi[automat.NadjiProizvod("43")].Cena <= ubacenNovac)
-                    {
-                        if (automat.Proizvodi[automat.NadjiProizvod("43")].Kolicina > 0)
-                        {
-                            automat.Proizvodi[automat.NadjiProizvod("43")].Kolicina--;
-                            ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("43")].Cena;
-                            rtbUbacenNovac.Text = ubacenNovac.ToString();
-                            rtbIdProizvoda.Text = "";
-                        }
-                        else
-                        {
-                            MessageBox.Show("Proizvod je trenutno nedostupan!");
-                            rtbIdProizvoda.Text = "";
-                        }
-                    }
-                    else
-                    {
-                        MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
-                        rtbIdProizvoda.Text = "";
-                    }
+                    Kupi("43");
                     break;
                 case "44":
-                    if(automat.Proizvodi[automat.NadjiProizvod("44")].Cena <= ubacenNovac)
-                    {
-                        if (automat.Proizvodi[automat.NadjiProizvod("44")].Kolicina > 0)
-                        {
-                            automat.Proizvodi[automat.NadjiProizvod("44")].Kolicina--;
-                            ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("44")].Cena;
-                            rtbUbacenNovac.Text = ubacenNovac.ToString();
-                            rtbIdProizvoda.Text = "";
-                        }
-                        else
-                        {
-                            MessageBox.Show("Proizvod je trenutno nedostupan!");
-                            rtbIdProizvoda.Text = "";
-                        }
-                    }
-                    else
-                    {
-                        MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
-                        rtbIdProizvoda.Text = "";
-                    }
+                    Kupi("44");
                     break;
                 default:
                     MessageBox.Show("Pogresan ID proizvoda!");
@@ -431,7 +161,7 @@ namespace ProjekatAutomat_VM
         {
             ubacenNovac += Convert.ToInt32(((Button)sender).Text);
             rtbUbacenNovac.Text = ubacenNovac.ToString();
-            rtbKasa.Text += $" {((Button)sender).Text}";
+            rtbKasa.Text += $"{((Button)sender).Text} ";
             rtbTransakcije.Text += $"Ubacio sam {((Button)sender).Text} dinara.\n";
             novcanice.Add(Convert.ToInt32(((Button)sender).Text));
         }
@@ -451,47 +181,116 @@ namespace ProjekatAutomat_VM
             }
         }
 
+        //admin panel kod
+        private void btnDodajProizvod_Click(object sender, EventArgs e)
+        {
+            if (txtAdminIdProizvoda.Text == "" || txtAdminKolicina.Text == "")
+            {
+                MessageBox.Show("Morate ukucati nesto!");
+            }
+            else if (Convert.ToInt32(txtAdminKolicina.Text) <= 0 || Convert.ToInt32(txtAdminKolicina.Text) > 5)
+            {
+                MessageBox.Show("Ovaj broj za kolicinu se ne prihvata, molim vas unesite broj izmedju 1-5");
+            }
+            else if (automat.NadjiProizvod(txtAdminIdProizvoda.Text) == -1)
+            {
+                MessageBox.Show("Ovaj proizvod ne postoji!");
+            }
+            else if (Convert.ToInt32(txtAdminKolicina.Text) + automat.Proizvodi[automat.NadjiProizvod(txtAdminIdProizvoda.Text)].Kolicina >= 5)
+            {
+                automat.Proizvodi[automat.NadjiProizvod(txtAdminIdProizvoda.Text)].Kolicina = 5;
+                polja[automat.NadjiProizvod(txtAdminIdProizvoda.Text)].Text = automat.Proizvodi[automat.NadjiProizvod(txtAdminIdProizvoda.Text)].ToString();
+            }
+            else 
+            { 
+                automat.Proizvodi[automat.NadjiProizvod(txtAdminIdProizvoda.Text)].Kolicina += Convert.ToInt32(txtAdminKolicina.Text);
+                polja[automat.NadjiProizvod(txtAdminIdProizvoda.Text)].Text = automat.Proizvodi[automat.NadjiProizvod(txtAdminIdProizvoda.Text)].ToString();
+            }
+        }
+
+        private void btnNapuniAutomat_Click(object sender, EventArgs e)
+        {
+            for(int i = 0; i < automat.Proizvodi.Count;i++)
+            {
+                automat.Proizvodi[i].Kolicina = 5;
+                polja[i].Text = automat.Proizvodi[i].ToString();
+            }
+        }
+
+        private void btnIzvadiNovac_Click(object sender, EventArgs e)
+        {
+            rtbKusur.Text = "";
+            foreach (int i in novcanice)
+            {
+                rtbKusur.Text += i + " ";
+            }
+            novcanice.Clear();
+            rtbTransakcije.Text += "Izbacen sav novac!\n";
+            rtbKasa.Text = "";
+            ubacenNovac = 0;
+            rtbUbacenNovac.Text = "";
+        }
         private void rtbTransakcije_TextChanged(object sender, EventArgs e)
         {
 
         }
-        #region GreedyZaKusur
+        #region Kusurski Algoritam
         private List<int> novcanice = new List<int>();
-       /* private void btnKusur_Click(object sender, EventArgs e)
+        //Coin exchange samo sa ogranicenim elementima, skontao sam da ce izbaciti gresku ako ide unapred, iskoristice istu novcanicu dva puta
+        //zbog toga unutrasnja petlja ide unazad, za svaku novcanivu proverava da li je moguce napraviti kusur sa njom, i ako jeste, dodaje je u listu kombinacija
+        //ako je nemoguce vratiti kusur idem do prvog najblizeg moguceg manjeg kusura
+        //skontao sam da i ako unutrasnja petlja ide unazad ne moram da dodajem proveru za novcanice ono da ako uzmem novcanicu od 50
+        // ne proveravam za vrednosti ispod dp[5] zato sto se onda trosi vreme bzvz
+        // nisam znao da kad se pravi lista konstruktor moze da uzme drugu listu kao startnu vrednost za objekat
+        private void btnKusur_Click(object sender, EventArgs e)
         {
-            novcanice.OrderByDescending(x => x);
-            int[] uKasi = new int[] { 0, 0, 0, 0, 0, 0 };
-            for (int i = 0; i < novcanice.Count; i++)
+            int[] dp = new int[(ubacenNovac/10) + 1];
+            List<int>[] komb = new List<int>[dp.Length];
+            komb[0] = new List<int>();
+            dp[0] = 0;
+            int iznos = ubacenNovac / 10;
+            for(int i = 1; i < dp.Length; i++)
             {
-                switch(novcanice[i])
-                {
-                    case 10:
-                        uKasi[0]++;
-                        kupovniNovac += 10;
-                        break;
-                    case 20:
-                        uKasi[1]++;
-                        kupovniNovac += 20;
-                        break;
-                    case 50:
-                        uKasi[2]++;
-                        kupovniNovac += 50;
-                        break;
-                    case 100:
-                        uKasi[3]++;
-                        kupovniNovac += 100;
-                        break;
-                    case 200:
-                        uKasi[4]++;
-                        kupovniNovac += 200;
-                        break;
-                    case 500:
-                        uKasi[5]++;
-                        kupovniNovac += 500;
-                        break;
-                }
+                dp[i] = int.MaxValue;
             }
-        }*/
+            if (dp.Length == 1)
+            {
+                rtbKusur.Text = "Kusur ne postoji!";
+            }
+            else 
+            {
+                rtbKusur.Text = "";
+                foreach (int i in novcanice)
+                {
+                    for (int j = dp.Length - 1; j >= i/10; j--)
+                    {
+                            if (dp[j - i / 10] != int.MaxValue && dp[j - i / 10] + 1 < dp[j])
+                            {
+                                dp[j] = dp[j - i / 10] + 1;
+                                komb[j]=new List<int>(komb[j-i/10]);
+                                komb[j].Add(i);   
+                            }
+                    }
+                }
+                //ovo je za najblizi moguci kusur
+                while (iznos > 0 && dp[iznos] == int.MaxValue) { iznos--;}
+                rtbKasa.Text = "";
+                foreach (int i in komb[iznos]) 
+                {
+                    novcanice.Remove(i);
+                    rtbKusur.Text +=i + " ";
+                }
+                foreach (int i in novcanice)
+                {
+                    rtbKasa.Text+=i + " ";
+                }
+                if (iznos == 0) { rtbKusur.Text += "Nemam vise novcanica"; }
+                else if (iznos < ubacenNovac / 10) { rtbKusur.Text += "Ostajem ti duzan, nemam vise novcanica"; }
+                
+                rtbUbacenNovac.Text = "0";
+                ubacenNovac = 0;
+            }
+        }   
 
         #endregion
 
@@ -656,8 +455,8 @@ namespace ProjekatAutomat_VM
             return putanja;
         }
 
+
         #endregion
 
-        
     }
 }

@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Windows.Forms;
 
 namespace ProjekatAutomat_VM
 {
@@ -20,6 +21,7 @@ namespace ProjekatAutomat_VM
                 }
             }
             return -1;
-        }  
+        }
+        
     }
 }
