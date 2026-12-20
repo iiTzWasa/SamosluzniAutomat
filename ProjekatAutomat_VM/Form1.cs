@@ -63,6 +63,8 @@ namespace ProjekatAutomat_VM
         }
 
         private void btnOkId_Click(object sender, EventArgs e)
+
+            //Ovo moze dosta da se skrati, u jednu metodu, al me mrzi bas
         {
             switch(rtbIdProizvoda.Text)
             {
@@ -71,18 +73,21 @@ namespace ProjekatAutomat_VM
                     {
                         if (automat.Proizvodi[automat.NadjiProizvod("11")].Kolicina > 0)
                         {
-                            automat.IzaberiProizvod("11");
+                            automat.Proizvodi[automat.NadjiProizvod("11")].Kolicina--;
                             ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("11")].Cena;
                             rtbUbacenNovac.Text = ubacenNovac.ToString();
+                            rtbIdProizvoda.Text = "";
                         }
                         else
                         {
                             MessageBox.Show("Proizvod je trenutno nedostupan!");
+                            rtbIdProizvoda.Text = "";
                         }
                     }
                     else
                     {
                         MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
+                        rtbIdProizvoda.Text = "";
                     }
                     break;
                 case "12":
@@ -90,18 +95,21 @@ namespace ProjekatAutomat_VM
                     {
                         if (automat.Proizvodi[automat.NadjiProizvod("12")].Kolicina > 0)
                         {
-                            automat.IzaberiProizvod("12");
+                            automat.Proizvodi[automat.NadjiProizvod("12")].Kolicina--;
                             ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("12")].Cena;
                             rtbUbacenNovac.Text = ubacenNovac.ToString();
+                            rtbIdProizvoda.Text = "";
                         }
                         else
                         {
                             MessageBox.Show("Proizvod je trenutno nedostupan!");
+                            rtbIdProizvoda.Text = "";
                         }
                     }
                     else
                     {
                         MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
+                        rtbIdProizvoda.Text = "";
                     }
                     break;
                 case "13":
@@ -109,18 +117,21 @@ namespace ProjekatAutomat_VM
                     {
                         if (automat.Proizvodi[automat.NadjiProizvod("13")].Kolicina > 0)
                         {
-                            automat.IzaberiProizvod("13");
+                            automat.Proizvodi[automat.NadjiProizvod("13")].Kolicina--;
                             ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("13")].Cena;
                             rtbUbacenNovac.Text = ubacenNovac.ToString();
+                            rtbIdProizvoda.Text = "";
                         }
                         else
                         {
                             MessageBox.Show("Proizvod je trenutno nedostupan!");
+                            rtbIdProizvoda.Text = "";
                         }
                     }
                     else
                     {
                         MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
+                        rtbIdProizvoda.Text = "";
                     }
                     break;
                 case "14":
@@ -128,18 +139,21 @@ namespace ProjekatAutomat_VM
                     {
                         if (automat.Proizvodi[automat.NadjiProizvod("14")].Kolicina > 0)
                         {
-                            automat.IzaberiProizvod("14");
+                            automat.Proizvodi[automat.NadjiProizvod("14")].Kolicina--;
                             ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("14")].Cena;
                             rtbUbacenNovac.Text = ubacenNovac.ToString();
+                            rtbIdProizvoda.Text = "";
                         }
                         else
                         {
                             MessageBox.Show("Proizvod je trenutno nedostupan!");
+                            rtbIdProizvoda.Text = "";
                         }
                     }
                     else
                     {
                         MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
+                        rtbIdProizvoda.Text = "";
                     }
                     break;
                 case "21":
@@ -147,18 +161,21 @@ namespace ProjekatAutomat_VM
                     {
                         if (automat.Proizvodi[automat.NadjiProizvod("21")].Kolicina > 0)
                         {
-                            automat.IzaberiProizvod("21");
+                            automat.Proizvodi[automat.NadjiProizvod("21")].Kolicina--;
                             ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("21")].Cena;
                             rtbUbacenNovac.Text = ubacenNovac.ToString();
+                            rtbIdProizvoda.Text = "";
                         }
                         else
                         {
                             MessageBox.Show("Proizvod je trenutno nedostupan!");
+                            rtbIdProizvoda.Text = "";   
                         }
                     }
                     else
                     {
                         MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
+                        rtbIdProizvoda.Text = "";
                     }
                     break;
                 case "22":
@@ -166,18 +183,21 @@ namespace ProjekatAutomat_VM
                     {
                         if (automat.Proizvodi[automat.NadjiProizvod("22")].Kolicina > 0)
                         {
-                            automat.IzaberiProizvod("22");
+                            automat.Proizvodi[automat.NadjiProizvod("22")].Kolicina--;
                             ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("22")].Cena;
                             rtbUbacenNovac.Text = ubacenNovac.ToString();
+                            rtbIdProizvoda.Text = "";
                         }
                         else
                         {
                             MessageBox.Show("Proizvod je trenutno nedostupan!");
+                            rtbIdProizvoda.Text = "";
                         }
                     }
                     else
                     {
                         MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
+                        rtbIdProizvoda.Text = "";
                     }
                     break;
                 case "23":
@@ -185,18 +205,21 @@ namespace ProjekatAutomat_VM
                     {
                         if (automat.Proizvodi[automat.NadjiProizvod("23")].Kolicina > 0)
                         {
-                            automat.IzaberiProizvod("23");
+                            automat.Proizvodi[automat.NadjiProizvod("23")].Kolicina--;
                             ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("23")].Cena;
                             rtbUbacenNovac.Text = ubacenNovac.ToString();
+                            rtbIdProizvoda.Text = "";
                         }
                         else
                         {
                             MessageBox.Show("Proizvod je trenutno nedostupan!");
+                            rtbIdProizvoda.Text = "";
                         }
                     }
                     else
                     {
                         MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
+                        rtbIdProizvoda.Text = "";
                     }
                     break;
                 case "24":
@@ -204,18 +227,21 @@ namespace ProjekatAutomat_VM
                     {
                         if (automat.Proizvodi[automat.NadjiProizvod("24")].Kolicina > 0)
                         {
-                            automat.IzaberiProizvod("24");
+                            automat.Proizvodi[automat.NadjiProizvod("24")].Kolicina--;
                             ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("24")].Cena;
                             rtbUbacenNovac.Text = ubacenNovac.ToString();
+                            rtbIdProizvoda.Text = "";
                         }
                         else
                         {
                             MessageBox.Show("Proizvod je trenutno nedostupan!");
+                            rtbIdProizvoda.Text = "";
                         }
                     }
                     else
                     {
                         MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
+                        rtbIdProizvoda.Text = "";
                     }
                     break;
                 case "31":
@@ -223,18 +249,21 @@ namespace ProjekatAutomat_VM
                     {
                         if (automat.Proizvodi[automat.NadjiProizvod("31")].Kolicina > 0)
                         {
-                            automat.IzaberiProizvod("31");
+                            automat.Proizvodi[automat.NadjiProizvod("31")].Kolicina--;
                             ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("31")].Cena;
                             rtbUbacenNovac.Text = ubacenNovac.ToString();
+                            rtbIdProizvoda.Text = "";
                         }
                         else
                         {
                             MessageBox.Show("Proizvod je trenutno nedostupan!");
+                            rtbIdProizvoda.Text = "";
                         }
                     }
                     else
                     {
                         MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
+                        rtbIdProizvoda.Text = "";
                     }
                     break;
                 case "32":
@@ -242,18 +271,21 @@ namespace ProjekatAutomat_VM
                     {
                         if (automat.Proizvodi[automat.NadjiProizvod("32")].Kolicina > 0)
                         {
-                            automat.IzaberiProizvod("32");
+                            automat.Proizvodi[automat.NadjiProizvod("32")].Kolicina--;
                             ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("32")].Cena;
                             rtbUbacenNovac.Text = ubacenNovac.ToString();
+                            rtbIdProizvoda.Text = "";
                         }
                         else
                         {
                             MessageBox.Show("Proizvod je trenutno nedostupan!");
+                            rtbIdProizvoda.Text = "";
                         }
                     }
                     else
                     {
                         MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
+                        rtbIdProizvoda.Text = "";
                     }
                     break;
                 case "33":
@@ -261,18 +293,20 @@ namespace ProjekatAutomat_VM
                     {
                         if (automat.Proizvodi[automat.NadjiProizvod("33")].Kolicina > 0)
                         {
-                            automat.IzaberiProizvod("33");
+                            automat.Proizvodi[automat.NadjiProizvod("33")].Kolicina--;
                             ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("33")].Cena;
                             rtbUbacenNovac.Text = ubacenNovac.ToString();
+                            rtbIdProizvoda.Text = "";
                         }
                         else
                         {
-                            MessageBox.Show("Proizvod je trenutno nedostupan!");
+                            MessageBox.Show("Proizvod je trenutno nedostupan!"); rtbIdProizvoda.Text = "";
                         }
                     }
                     else
                     {
                         MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
+                        rtbIdProizvoda.Text = "";
                     }
                     break;
                 case "34":
@@ -280,18 +314,21 @@ namespace ProjekatAutomat_VM
                     {
                         if (automat.Proizvodi[automat.NadjiProizvod("34")].Kolicina > 0)
                         {
-                            automat.IzaberiProizvod("34");
+                            automat.Proizvodi[automat.NadjiProizvod("34")].Kolicina--;
                             ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("34")].Cena;
                             rtbUbacenNovac.Text = ubacenNovac.ToString();
+                            rtbIdProizvoda.Text = "";
                         }
                         else
                         {
                             MessageBox.Show("Proizvod je trenutno nedostupan!");
+                            rtbIdProizvoda.Text = "";
                         }
                     }
                     else
                     {
                         MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
+                        rtbIdProizvoda.Text = "";
                     }
                     break;
                 case "41":
@@ -299,18 +336,21 @@ namespace ProjekatAutomat_VM
                     {
                         if (automat.Proizvodi[automat.NadjiProizvod("41")].Kolicina > 0)
                         {
-                            automat.IzaberiProizvod("41");
+                            automat.Proizvodi[automat.NadjiProizvod("41")].Kolicina--;
                             ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("41")].Cena;
                             rtbUbacenNovac.Text = ubacenNovac.ToString();
+                            rtbIdProizvoda.Text = "";
                         }
                         else
                         {
                             MessageBox.Show("Proizvod je trenutno nedostupan!");
+                            rtbIdProizvoda.Text = "";
                         }
                     }
                     else
                     {
                         MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
+                        rtbIdProizvoda.Text = "";
                     }
                     break;
                 case "42":
@@ -318,18 +358,21 @@ namespace ProjekatAutomat_VM
                     {
                         if (automat.Proizvodi[automat.NadjiProizvod("42")].Kolicina > 0)
                         {
-                            automat.IzaberiProizvod("42");
+                            automat.Proizvodi[automat.NadjiProizvod("42")].Kolicina--;
                             ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("42")].Cena;
                             rtbUbacenNovac.Text = ubacenNovac.ToString();
+                            rtbIdProizvoda.Text = "";
                         }
                         else
                         {
                             MessageBox.Show("Proizvod je trenutno nedostupan!");
+                            rtbIdProizvoda.Text = "";
                         }
                     }
                     else
                     {
                         MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
+                        rtbIdProizvoda.Text = "";
                     }
                     break;
                 case "43":
@@ -337,18 +380,21 @@ namespace ProjekatAutomat_VM
                     {
                         if (automat.Proizvodi[automat.NadjiProizvod("43")].Kolicina > 0)
                         {
-                            automat.IzaberiProizvod("43");
+                            automat.Proizvodi[automat.NadjiProizvod("43")].Kolicina--;
                             ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("43")].Cena;
                             rtbUbacenNovac.Text = ubacenNovac.ToString();
+                            rtbIdProizvoda.Text = "";
                         }
                         else
                         {
                             MessageBox.Show("Proizvod je trenutno nedostupan!");
+                            rtbIdProizvoda.Text = "";
                         }
                     }
                     else
                     {
                         MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
+                        rtbIdProizvoda.Text = "";
                     }
                     break;
                 case "44":
@@ -356,18 +402,21 @@ namespace ProjekatAutomat_VM
                     {
                         if (automat.Proizvodi[automat.NadjiProizvod("44")].Kolicina > 0)
                         {
-                            automat.IzaberiProizvod("44");
+                            automat.Proizvodi[automat.NadjiProizvod("44")].Kolicina--;
                             ubacenNovac -= automat.Proizvodi[automat.NadjiProizvod("44")].Cena;
                             rtbUbacenNovac.Text = ubacenNovac.ToString();
+                            rtbIdProizvoda.Text = "";
                         }
                         else
                         {
                             MessageBox.Show("Proizvod je trenutno nedostupan!");
+                            rtbIdProizvoda.Text = "";
                         }
                     }
                     else
                     {
                         MessageBox.Show("Nedovoljno novca za kupovinu proizvoda!");
+                        rtbIdProizvoda.Text = "";
                     }
                     break;
                 default:
@@ -408,7 +457,7 @@ namespace ProjekatAutomat_VM
         }
         #region GreedyZaKusur
         private List<int> novcanice = new List<int>();
-        private void btnKusur_Click(object sender, EventArgs e)
+       /* private void btnKusur_Click(object sender, EventArgs e)
         {
             novcanice.OrderByDescending(x => x);
             int[] uKasi = new int[] { 0, 0, 0, 0, 0, 0 };
@@ -442,7 +491,8 @@ namespace ProjekatAutomat_VM
                         break;
                 }
             }
-        }
+        }*/
+
         #endregion
 
         #region Stil (izgled forme)
